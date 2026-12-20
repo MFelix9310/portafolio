@@ -1414,43 +1414,43 @@
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b1.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b1.webp",
-      "bytes": 539260
+      "bytes": 629490
     },
     "projects/acceso-cubierta-metalica/planos/lamina_b2.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b2.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b2.webp",
-      "bytes": 465520
+      "bytes": 557142
     },
     "projects/acceso-cubierta-metalica/planos/lamina_b3.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b3.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b3.webp",
-      "bytes": 230762
+      "bytes": 298072
     },
     "projects/acceso-cubierta-metalica/planos/lamina_b4.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b4.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b4.webp",
-      "bytes": 315574
+      "bytes": 380412
     },
     "projects/acceso-cubierta-metalica/planos/lamina_a1.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a1.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a1.webp",
-      "bytes": 326760
+      "bytes": 397028
     },
     "projects/acceso-cubierta-metalica/planos/lamina_a2.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a2.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a2.webp",
-      "bytes": 264656
+      "bytes": 335302
     },
     "projects/acceso-cubierta-metalica/planos/lamina_a3.png": {
       "kind": "document",
       "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a3.webp",
       "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a3.webp",
-      "bytes": 271900
+      "bytes": 338776
     },
     "projects/casa-29-propuesta-estructural/00_miniatura.png": {
       "kind": "image",
@@ -1534,7 +1534,7 @@
       "kind": "document",
       "storagePath": "media/projects/gas-natural-en-talud/planos/lamina_c1.webp",
       "localFile": "out\\images\\projects\\gas-natural-en-talud\\planos\\lamina_c1.webp",
-      "bytes": 441552
+      "bytes": 544034
     },
     "projects/mantenimiento-laboratorios/00_miniatura.png": {
       "kind": "image",
@@ -1619,6 +1619,792 @@
       "storagePath": "media/projects/pushover-portico-asce41/planos/memoria-pushover.pdf",
       "localFile": "out\\images\\projects\\pushover-portico-asce41\\planos\\memoria-pushover.pdf",
       "bytes": 14959597
+    },
+    "projects/anclaje-paneles-solares/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\00_miniatura.webp",
+      "bytes": 103936
+    },
+    "projects/anclaje-paneles-solares/01_isometrico_capas.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/01_isometrico_capas.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\01_isometrico_capas.webp",
+      "bytes": 103936
+    },
+    "projects/anclaje-paneles-solares/02_anclaje_terminado.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/02_anclaje_terminado.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\02_anclaje_terminado.webp",
+      "bytes": 172500
+    },
+    "projects/anclaje-paneles-solares/03_abrir_nucleo.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/03_abrir_nucleo.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\03_abrir_nucleo.webp",
+      "bytes": 118212
+    },
+    "projects/anclaje-paneles-solares/04_vaciar_pedestal.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/04_vaciar_pedestal.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\04_vaciar_pedestal.webp",
+      "bytes": 130784
+    },
+    "projects/anclaje-paneles-solares/05_base_y_tornillos.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/05_base_y_tornillos.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\05_base_y_tornillos.webp",
+      "bytes": 135524
+    },
+    "projects/anclaje-paneles-solares/06_pull_out.png": {
+      "kind": "image",
+      "storagePath": "media/projects/anclaje-paneles-solares/06_pull_out.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\06_pull_out.webp",
+      "bytes": 148724
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a01.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a01.webp",
+      "bytes": 501852
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a02.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a02.webp",
+      "bytes": 497858
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a03.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a03.webp",
+      "bytes": 368648
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a04.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a04.webp",
+      "bytes": 396702
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a05.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a05.webp",
+      "bytes": 409830
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a06.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a06.webp",
+      "bytes": 421860
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a07.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a07.webp",
+      "bytes": 443466
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_a08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_a08.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_a08.webp",
+      "bytes": 605316
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_b01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_b01.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_b01.webp",
+      "bytes": 333690
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_b02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_b02.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_b02.webp",
+      "bytes": 340078
+    },
+    "projects/anclaje-paneles-solares/planos/lamina_b03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/anclaje-paneles-solares/planos/lamina_b03.webp",
+      "localFile": "out\\images\\projects\\anclaje-paneles-solares\\planos\\lamina_b03.webp",
+      "bytes": 344514
+    },
+    "projects/cabezal-cuatro-pilotes/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\00_miniatura.webp",
+      "bytes": 99818
+    },
+    "projects/cabezal-cuatro-pilotes/01_planta_cabezal.png": {
+      "kind": "image",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/01_planta_cabezal.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\01_planta_cabezal.webp",
+      "bytes": 99818
+    },
+    "projects/cabezal-cuatro-pilotes/02_corte_cabezal.png": {
+      "kind": "image",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/02_corte_cabezal.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\02_corte_cabezal.webp",
+      "bytes": 113088
+    },
+    "projects/cabezal-cuatro-pilotes/03_lamina_2.png": {
+      "kind": "image",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/03_lamina_2.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\03_lamina_2.webp",
+      "bytes": 203446
+    },
+    "projects/cabezal-cuatro-pilotes/04_lamina_3.png": {
+      "kind": "image",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/04_lamina_3.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\04_lamina_3.webp",
+      "bytes": 143790
+    },
+    "projects/cabezal-cuatro-pilotes/planos/lamina_c01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/planos/lamina_c01.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\planos\\lamina_c01.webp",
+      "bytes": 576440
+    },
+    "projects/cabezal-cuatro-pilotes/planos/lamina_c02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/planos/lamina_c02.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\planos\\lamina_c02.webp",
+      "bytes": 618220
+    },
+    "projects/cabezal-cuatro-pilotes/planos/lamina_c03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/cabezal-cuatro-pilotes/planos/lamina_c03.webp",
+      "localFile": "out\\images\\projects\\cabezal-cuatro-pilotes\\planos\\lamina_c03.webp",
+      "bytes": 406300
+    },
+    "projects/danos-losa-nervada/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\00_miniatura.webp",
+      "bytes": 157882
+    },
+    "projects/danos-losa-nervada/01_planta_pines.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/01_planta_pines.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\01_planta_pines.webp",
+      "bytes": 157882
+    },
+    "projects/danos-losa-nervada/02_tipologias.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/02_tipologias.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\02_tipologias.webp",
+      "bytes": 174928
+    },
+    "projects/danos-losa-nervada/03_seccion_esquematica.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/03_seccion_esquematica.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\03_seccion_esquematica.webp",
+      "bytes": 61230
+    },
+    "projects/danos-losa-nervada/04_detalle_zona.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/04_detalle_zona.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\04_detalle_zona.webp",
+      "bytes": 196660
+    },
+    "projects/danos-losa-nervada/05_reposicion_cortes.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/05_reposicion_cortes.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\05_reposicion_cortes.webp",
+      "bytes": 109420
+    },
+    "projects/danos-losa-nervada/06_reposicion_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/danos-losa-nervada/06_reposicion_3d.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\06_reposicion_3d.webp",
+      "bytes": 142572
+    },
+    "projects/danos-losa-nervada/planos/lamina_p01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p01.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p01.webp",
+      "bytes": 391426
+    },
+    "projects/danos-losa-nervada/planos/lamina_p02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p02.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p02.webp",
+      "bytes": 474960
+    },
+    "projects/danos-losa-nervada/planos/lamina_p03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p03.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p03.webp",
+      "bytes": 369536
+    },
+    "projects/danos-losa-nervada/planos/lamina_p04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p04.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p04.webp",
+      "bytes": 439804
+    },
+    "projects/danos-losa-nervada/planos/lamina_p05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p05.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p05.webp",
+      "bytes": 518874
+    },
+    "projects/danos-losa-nervada/planos/lamina_p06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p06.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p06.webp",
+      "bytes": 401692
+    },
+    "projects/danos-losa-nervada/planos/lamina_p07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p07.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p07.webp",
+      "bytes": 535838
+    },
+    "projects/danos-losa-nervada/planos/lamina_p08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p08.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p08.webp",
+      "bytes": 514484
+    },
+    "projects/danos-losa-nervada/planos/lamina_p09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p09.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p09.webp",
+      "bytes": 648414
+    },
+    "projects/danos-losa-nervada/planos/lamina_p10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p10.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p10.webp",
+      "bytes": 236756
+    },
+    "projects/danos-losa-nervada/planos/lamina_p11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_p11.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_p11.webp",
+      "bytes": 660288
+    },
+    "projects/danos-losa-nervada/planos/lamina_l01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_l01.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_l01.webp",
+      "bytes": 315346
+    },
+    "projects/danos-losa-nervada/planos/lamina_l02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_l02.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_l02.webp",
+      "bytes": 507696
+    },
+    "projects/danos-losa-nervada/planos/lamina_k01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_k01.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_k01.webp",
+      "bytes": 196292
+    },
+    "projects/danos-losa-nervada/planos/lamina_k02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/danos-losa-nervada/planos/lamina_k02.webp",
+      "localFile": "out\\images\\projects\\danos-losa-nervada\\planos\\lamina_k02.webp",
+      "bytes": 454538
+    },
+    "projects/edificio-docentes/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\00_miniatura.webp",
+      "bytes": 95394
+    },
+    "projects/edificio-docentes/01_interior_general.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/01_interior_general.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\01_interior_general.webp",
+      "bytes": 73628
+    },
+    "projects/edificio-docentes/03_ambientes_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/03_ambientes_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\03_ambientes_3d.webp",
+      "bytes": 161374
+    },
+    "projects/edificio-docentes/04_fachadas.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/04_fachadas.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\04_fachadas.webp",
+      "bytes": 75516
+    },
+    "projects/edificio-docentes/05_cimentacion_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/05_cimentacion_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\05_cimentacion_3d.webp",
+      "bytes": 53758
+    },
+    "projects/edificio-docentes/06_instalaciones_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-docentes/06_instalaciones_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\06_instalaciones_3d.webp",
+      "bytes": 150382
+    },
+    "projects/edificio-docentes/planos/lamina_d01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d01.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d01.webp",
+      "bytes": 556558
+    },
+    "projects/edificio-docentes/planos/lamina_d02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d02.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d02.webp",
+      "bytes": 421694
+    },
+    "projects/edificio-docentes/planos/lamina_d03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d03.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d03.webp",
+      "bytes": 372386
+    },
+    "projects/edificio-docentes/planos/lamina_d04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d04.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d04.webp",
+      "bytes": 252876
+    },
+    "projects/edificio-docentes/planos/lamina_d05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d05.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d05.webp",
+      "bytes": 243736
+    },
+    "projects/edificio-docentes/planos/lamina_d06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d06.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d06.webp",
+      "bytes": 428630
+    },
+    "projects/edificio-docentes/planos/lamina_d07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d07.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d07.webp",
+      "bytes": 253424
+    },
+    "projects/edificio-docentes/planos/lamina_d08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d08.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d08.webp",
+      "bytes": 351292
+    },
+    "projects/edificio-docentes/planos/lamina_d09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d09.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d09.webp",
+      "bytes": 376388
+    },
+    "projects/edificio-docentes/planos/lamina_d10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d10.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d10.webp",
+      "bytes": 236358
+    },
+    "projects/edificio-docentes/planos/lamina_d11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d11.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d11.webp",
+      "bytes": 372266
+    },
+    "projects/edificio-docentes/planos/lamina_d12.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d12.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d12.webp",
+      "bytes": 436358
+    },
+    "projects/edificio-docentes/planos/lamina_d13.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-docentes/planos/lamina_d13.webp",
+      "localFile": "out\\images\\projects\\edificio-docentes\\planos\\lamina_d13.webp",
+      "bytes": 411906
+    },
+    "projects/laboratorio-autotronica/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\00_miniatura.webp",
+      "bytes": 102836
+    },
+    "projects/laboratorio-autotronica/01_exterior.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/01_exterior.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\01_exterior.webp",
+      "bytes": 102836
+    },
+    "projects/laboratorio-autotronica/02_seccionada.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/02_seccionada.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\02_seccionada.webp",
+      "bytes": 50996
+    },
+    "projects/laboratorio-autotronica/03_interiores.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/03_interiores.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\03_interiores.webp",
+      "bytes": 120204
+    },
+    "projects/laboratorio-autotronica/04_estructura_cubierta.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/04_estructura_cubierta.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\04_estructura_cubierta.webp",
+      "bytes": 132932
+    },
+    "projects/laboratorio-autotronica/05_armado_columnas.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/05_armado_columnas.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\05_armado_columnas.webp",
+      "bytes": 101090
+    },
+    "projects/laboratorio-autotronica/06_nudo_viga_columna.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/06_nudo_viga_columna.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\06_nudo_viga_columna.webp",
+      "bytes": 103686
+    },
+    "projects/laboratorio-autotronica/07_canalizacion_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/07_canalizacion_3d.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\07_canalizacion_3d.webp",
+      "bytes": 95652
+    },
+    "projects/laboratorio-autotronica/08_sanitarias.png": {
+      "kind": "image",
+      "storagePath": "media/projects/laboratorio-autotronica/08_sanitarias.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\08_sanitarias.webp",
+      "bytes": 71342
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l01.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l01.webp",
+      "bytes": 373806
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l02.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l02.webp",
+      "bytes": 272526
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l03.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l03.webp",
+      "bytes": 184160
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l04.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l04.webp",
+      "bytes": 188794
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l05.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l05.webp",
+      "bytes": 228772
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l06.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l06.webp",
+      "bytes": 376642
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l07.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l07.webp",
+      "bytes": 143660
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l08.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l08.webp",
+      "bytes": 130260
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l09.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l09.webp",
+      "bytes": 401204
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l10.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l10.webp",
+      "bytes": 361548
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l11.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l11.webp",
+      "bytes": 387690
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l12.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l12.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l12.webp",
+      "bytes": 367646
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l13.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l13.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l13.webp",
+      "bytes": 450396
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l14.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l14.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l14.webp",
+      "bytes": 211668
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l15.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l15.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l15.webp",
+      "bytes": 197782
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l16.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l16.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l16.webp",
+      "bytes": 297266
+    },
+    "projects/laboratorio-autotronica/planos/lamina_l17.png": {
+      "kind": "document",
+      "storagePath": "media/projects/laboratorio-autotronica/planos/lamina_l17.webp",
+      "localFile": "out\\images\\projects\\laboratorio-autotronica\\planos\\lamina_l17.webp",
+      "bytes": 228532
+    },
+    "projects/micropilotes-verja/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/micropilotes-verja/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\00_miniatura.webp",
+      "bytes": 246192
+    },
+    "projects/micropilotes-verja/01_seccion_tipica.png": {
+      "kind": "image",
+      "storagePath": "media/projects/micropilotes-verja/01_seccion_tipica.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\01_seccion_tipica.webp",
+      "bytes": 252370
+    },
+    "projects/micropilotes-verja/02_cabezal_y_camisa.png": {
+      "kind": "image",
+      "storagePath": "media/projects/micropilotes-verja/02_cabezal_y_camisa.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\02_cabezal_y_camisa.webp",
+      "bytes": 201534
+    },
+    "projects/micropilotes-verja/03_perfil_suelo.png": {
+      "kind": "image",
+      "storagePath": "media/projects/micropilotes-verja/03_perfil_suelo.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\03_perfil_suelo.webp",
+      "bytes": 160674
+    },
+    "projects/micropilotes-verja/planos/lamina_m01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/micropilotes-verja/planos/lamina_m01.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\planos\\lamina_m01.webp",
+      "bytes": 650220
+    },
+    "projects/micropilotes-verja/planos/lamina_m02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/micropilotes-verja/planos/lamina_m02.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\planos\\lamina_m02.webp",
+      "bytes": 843602
+    },
+    "projects/micropilotes-verja/planos/lamina_m03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/micropilotes-verja/planos/lamina_m03.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\planos\\lamina_m03.webp",
+      "bytes": 674764
+    },
+    "projects/micropilotes-verja/planos/lamina_m04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/micropilotes-verja/planos/lamina_m04.webp",
+      "localFile": "out\\images\\projects\\micropilotes-verja\\planos\\lamina_m04.webp",
+      "bytes": 541694
+    },
+    "projects/vivienda-unifamiliar/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\00_miniatura.webp",
+      "bytes": 60262
+    },
+    "projects/vivienda-unifamiliar/01_vista_sureste.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/01_vista_sureste.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\01_vista_sureste.webp",
+      "bytes": 60262
+    },
+    "projects/vivienda-unifamiliar/02_corte_longitudinal_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/02_corte_longitudinal_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\02_corte_longitudinal_3d.webp",
+      "bytes": 39440
+    },
+    "projects/vivienda-unifamiliar/03_corte_transversal_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/03_corte_transversal_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\03_corte_transversal_3d.webp",
+      "bytes": 110194
+    },
+    "projects/vivienda-unifamiliar/04_planta_baja_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/04_planta_baja_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\04_planta_baja_3d.webp",
+      "bytes": 94784
+    },
+    "projects/vivienda-unifamiliar/05_planta_alta_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/05_planta_alta_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\05_planta_alta_3d.webp",
+      "bytes": 105400
+    },
+    "projects/vivienda-unifamiliar/06_cimentacion_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/06_cimentacion_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\06_cimentacion_3d.webp",
+      "bytes": 207476
+    },
+    "projects/vivienda-unifamiliar/07_zapatas_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/07_zapatas_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\07_zapatas_3d.webp",
+      "bytes": 118256
+    },
+    "projects/vivienda-unifamiliar/08_nudos_acero.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/08_nudos_acero.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\08_nudos_acero.webp",
+      "bytes": 80890
+    },
+    "projects/vivienda-unifamiliar/10_instalaciones_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/vivienda-unifamiliar/10_instalaciones_3d.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\10_instalaciones_3d.webp",
+      "bytes": 102398
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v01.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v01.webp",
+      "bytes": 541700
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v02.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v02.webp",
+      "bytes": 372274
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v03.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v03.webp",
+      "bytes": 660080
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v04.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v04.webp",
+      "bytes": 487006
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v05.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v05.webp",
+      "bytes": 471722
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v06.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v06.webp",
+      "bytes": 371720
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v07.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v07.webp",
+      "bytes": 384358
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v08.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v08.webp",
+      "bytes": 394150
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v09.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v09.webp",
+      "bytes": 346314
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v10.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v10.webp",
+      "bytes": 535406
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v11.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v11.webp",
+      "bytes": 395226
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v12.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v12.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v12.webp",
+      "bytes": 326014
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v13.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v13.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v13.webp",
+      "bytes": 320114
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v14.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v14.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v14.webp",
+      "bytes": 526590
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v15.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v15.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v15.webp",
+      "bytes": 296000
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v16.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v16.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v16.webp",
+      "bytes": 388658
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v17.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v17.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v17.webp",
+      "bytes": 254664
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v18.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v18.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v18.webp",
+      "bytes": 282140
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v19.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v19.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v19.webp",
+      "bytes": 496862
+    },
+    "projects/vivienda-unifamiliar/planos/lamina_v20.png": {
+      "kind": "document",
+      "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v20.webp",
+      "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v20.webp",
+      "bytes": 373070
     }
   }
 }

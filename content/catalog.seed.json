@@ -262,8 +262,8 @@
         "en": "Nonlinear static analysis in both directions of a reinforced concrete space frame in SeismoStruct, with a fibre model, capacity curves, ASCE 41-23 target displacement and plastic hinge sequence."
       },
       "body": {
-        "es": "El pórtico tiene un vano de 7 m en X y otro de 6 m en Y, con 3 m de altura, columnas de 30 por 30 cm y vigas de 30 por 40 y 25 por 40 cm. Se modeló con fibras y plasticidad distribuida, con no linealidad geométrica y de materiales, y se empujó en cada dirección con control de respuesta.\n\nDe cada curva de capacidad sale su idealización bilineal y el desplazamiento objetivo por el método de coeficientes de ASCE 41-23 para cada nivel de desempeño. La dirección Y resulta más resistente, con una fluencia de 120,81 kN frente a 107,05 kN en X, y por eso sus desplazamientos objetivo son menores.\n\nEl daño aparece donde debe: fluencia del acero y luego aplastamiento del hormigón, con rótulas en los extremos de vigas y en la base de las columnas. La verificación de demanda frente a capacidad de rotación confirma que ningún elemento la supera en los pasos evaluados. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
-        "en": "The frame has a 7 m bay in X and a 6 m bay in Y, 3 m tall, with 30 by 30 cm columns and 30 by 40 and 25 by 40 cm beams. It was modelled with fibres and distributed plasticity, with geometric and material nonlinearity, and pushed in each direction under response control.\n\nEach capacity curve gives its bilinear idealisation and the ASCE 41-23 coefficient method target displacement for every performance level. The Y direction is stronger, yielding at 120.81 kN against 107.05 kN in X, so its target displacements are smaller.\n\nDamage shows up where it should: steel yielding and then concrete crushing, with hinges at the beam ends and the column bases. The rotation demand to capacity check confirms no member exceeds it in the evaluated steps. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+        "es": "El pórtico tiene un vano de 7 m en X y otro de 6 m en Y, con 3 m de altura, columnas de 30 por 30 cm y vigas de 30 por 40 y 25 por 40 cm. Se modeló con fibras y plasticidad distribuida, con no linealidad geométrica y de materiales, y se empujó en cada dirección con control de respuesta.\n\nDe cada curva de capacidad sale su idealización bilineal y el desplazamiento objetivo por el método de coeficientes de ASCE 41-23 para cada nivel de desempeño. La dirección Y resulta más resistente, con una fluencia de 120,81 kN frente a 107,05 kN en X, y por eso sus desplazamientos objetivo son menores.\n\nEl daño aparece donde debe: fluencia del acero y luego aplastamiento del hormigón, con rótulas en los extremos de vigas y en la base de las columnas. La verificación de demanda frente a capacidad de rotación confirma que ningún elemento la supera en los pasos evaluados. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes.",
+        "en": "The frame has a 7 m bay in X and a 6 m bay in Y, 3 m tall, with 30 by 30 cm columns and 30 by 40 and 25 by 40 cm beams. It was modelled with fibres and distributed plasticity, with geometric and material nonlinearity, and pushed in each direction under response control.\n\nEach capacity curve gives its bilinear idealisation and the ASCE 41-23 coefficient method target displacement for every performance level. The Y direction is stronger, yielding at 120.81 kN against 107.05 kN in X, so its target displacements are smaller.\n\nDamage shows up where it should: steel yielding and then concrete crushing, with hinges at the beam ends and the column bases. The rotation demand to capacity check confirms no member exceeds it in the evaluated steps. Coursework for the Master in Seismic Resistant Structures."
       },
       "technologies": [
         "SeismoStruct",
@@ -342,8 +342,8 @@
         "en": "Displacement based seismic design of an 8 storey reinforced concrete wall building and its check with a nonlinear OpenSees model, which reproduces the design displacements and drifts."
       },
       "body": {
-        "es": "En lugar de partir de una fuerza y comprobar después cuánto se mueve el edificio, el método fija primero el desplazamiento que se acepta y de ahí obtiene la rigidez y el cortante que necesita la estructura.\n\nEl perfil de desplazamientos de diseño da una altura efectiva de 20,72 m y un desplazamiento de 0,225 m. Con un amortiguamiento equivalente del sistema, el periodo efectivo sale de 1,386 s y el cortante basal de unos 10 000 kN, repartido entre muros de 6, 4 y 3 m. El de 3 m apenas llega a fluencia, y el cálculo lo deja a la vista.\n\nLa verificación en OpenSees empuja el mismo edificio hasta el desplazamiento de techo de diseño y compara desplazamientos y derivas piso a piso con los del método. El cálculo se repitió en una hoja de Excel para comprobarlo por dos caminos. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
-        "en": "Instead of starting from a force and checking afterwards how much the building moves, the method fixes the acceptable displacement first and derives the stiffness and shear the structure needs.\n\nThe design displacement profile gives an effective height of 20.72 m and a displacement of 0.225 m. With an equivalent system damping, the effective period comes out at 1.386 s and the base shear at about 10,000 kN, shared between 6, 4 and 3 m walls. The 3 m wall barely reaches yield, and the calculation makes that visible.\n\nThe OpenSees check pushes the same building to the design roof displacement and compares storey displacements and drifts with the method. The calculation was repeated in an Excel sheet to verify it two ways. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+        "es": "En lugar de partir de una fuerza y comprobar después cuánto se mueve el edificio, el método fija primero el desplazamiento que se acepta y de ahí obtiene la rigidez y el cortante que necesita la estructura.\n\nEl perfil de desplazamientos de diseño da una altura efectiva de 20,72 m y un desplazamiento de 0,225 m. Con un amortiguamiento equivalente del sistema, el periodo efectivo sale de 1,386 s y el cortante basal de unos 10 000 kN, repartido entre muros de 6, 4 y 3 m. El de 3 m apenas llega a fluencia, y el cálculo lo deja a la vista.\n\nLa verificación en OpenSees empuja el mismo edificio hasta el desplazamiento de techo de diseño y compara desplazamientos y derivas piso a piso con los del método. El cálculo se repitió en una hoja de Excel para comprobarlo por dos caminos. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes.",
+        "en": "Instead of starting from a force and checking afterwards how much the building moves, the method fixes the acceptable displacement first and derives the stiffness and shear the structure needs.\n\nThe design displacement profile gives an effective height of 20.72 m and a displacement of 0.225 m. With an equivalent system damping, the effective period comes out at 1.386 s and the base shear at about 10,000 kN, shared between 6, 4 and 3 m walls. The 3 m wall barely reaches yield, and the calculation makes that visible.\n\nThe OpenSees check pushes the same building to the design roof displacement and compares storey displacements and drifts with the method. The calculation was repeated in an Excel sheet to verify it two ways. Coursework for the Master in Seismic Resistant Structures."
       },
       "technologies": [
         "OpenSees",
@@ -422,8 +422,8 @@
         "en": "Moment curvature diagrams and capacity curves of a reinforced concrete T wall for both earthquake directions, solved three ways: an in house fibre analysis, OpenSees and SeismoStruct."
       },
       "body": {
-        "es": "El muro tiene un ala de 4,00 por 0,40 m y un alma de 6,60 por 0,40 m, con 7,00 m de longitud, 113 barras de 18 mm y estribos de 12 mm cada 150 mm, con cuatro elementos de borde confinados. La forma en T hace que responda distinto según el sentido del sismo, y por eso cada dirección se calcula aparte.\n\nEl análisis de fibras con el hormigón confinado de Mander da el diagrama momento curvatura y sus niveles de desempeño. Con él se obtienen las curvas de capacidad del muro y los factores de confinamiento de los elementos de borde.\n\nOpenSees y SeismoStruct repiten el mismo muro y los tres resultados se comparan nivel por nivel, de modo que cada cifra queda contrastada por un segundo programa. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
-        "en": "The wall has a 4.00 by 0.40 m flange and a 6.60 by 0.40 m web, 7.00 m long, with 113 bars of 18 mm and 12 mm hoops every 150 mm, and four confined boundary elements. The T shape makes it respond differently depending on the earthquake direction, so each direction is calculated separately.\n\nThe fibre analysis with Mander confined concrete gives the moment curvature diagram and its performance levels. From it come the wall capacity curves and the confinement factors of the boundary elements.\n\nOpenSees and SeismoStruct repeat the same wall and the three results are compared level by level, so every figure is checked against a second program. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+        "es": "El muro tiene un ala de 4,00 por 0,40 m y un alma de 6,60 por 0,40 m, con 7,00 m de longitud, 113 barras de 18 mm y estribos de 12 mm cada 150 mm, con cuatro elementos de borde confinados. La forma en T hace que responda distinto según el sentido del sismo, y por eso cada dirección se calcula aparte.\n\nEl análisis de fibras con el hormigón confinado de Mander da el diagrama momento curvatura y sus niveles de desempeño. Con él se obtienen las curvas de capacidad del muro y los factores de confinamiento de los elementos de borde.\n\nOpenSees y SeismoStruct repiten el mismo muro y los tres resultados se comparan nivel por nivel, de modo que cada cifra queda contrastada por un segundo programa. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes.",
+        "en": "The wall has a 4.00 by 0.40 m flange and a 6.60 by 0.40 m web, 7.00 m long, with 113 bars of 18 mm and 12 mm hoops every 150 mm, and four confined boundary elements. The T shape makes it respond differently depending on the earthquake direction, so each direction is calculated separately.\n\nThe fibre analysis with Mander confined concrete gives the moment curvature diagram and its performance levels. From it come the wall capacity curves and the confinement factors of the boundary elements.\n\nOpenSees and SeismoStruct repeat the same wall and the three results are compared level by level, so every figure is checked against a second program. Coursework for the Master in Seismic Resistant Structures."
       },
       "technologies": [
         "OpenSees",
@@ -498,8 +498,8 @@
         "en": "Structural proposal in IFC from an undimensioned model"
       },
       "summary": {
-        "es": "Estructura preliminar de una vivienda en Riobamba levantada desde un DXF de 13 115 caras 3D sin cotas, ejes ni materiales, y entregada como modelo IFC4 validado con 63 elementos, cargas y demandas gravitacionales.",
-        "en": "Preliminary structure for a house in Riobamba built from a DXF of 13,115 3D faces with no dimensions, grids or materials, delivered as a validated IFC4 model with 63 elements, loads and gravity demands."
+        "es": "Estructura preliminar de una vivienda levantada desde un DXF de 13 115 caras 3D sin cotas, ejes ni materiales, y entregada como modelo IFC4 validado con 63 elementos, cargas y demandas gravitacionales.",
+        "en": "Preliminary structure for a house built from a DXF of 13,115 3D faces with no dimensions, grids or materials, delivered as a validated IFC4 model with 63 elements, loads and gravity demands."
       },
       "body": {
         "es": "El punto de partida era un modelo de arquitectura que solo traía caras 3D. Su cabecera decía milímetros, pero los escalones de 0,1667 por 0,30 y los niveles de 3 unidades apuntaban a metros, así que la escala quedó como supuesto declarado y se pidió una medida real para confirmarla.\n\nSobre esa geometría se propusieron 28 tramos de columnas, 24 vigas continuas, 7 tramos de muros y 4 losas, respetando el receso de la escalera, los distintos planos de cubierta y las ventanas del muro posterior. El IFC4 pasó la validación de esquema y generó 63 de 63 geometrías, y se entregó con visor 3D y los datos de geometría y cargas para poder reproducirlo.\n\nLa memoria dice con claridad lo que es y lo que no: cubre cargas y demandas gravitacionales locales, y deja pendientes el análisis global, el armado, las conexiones y la cimentación. Validar el archivo comprueba el archivo, no la seguridad de la estructura.",
@@ -1165,6 +1165,263 @@
       "documents": []
     },
     {
+      "slug": "vivienda-unifamiliar",
+      "featured": true,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 8,
+      "title": {
+        "es": "Vivienda unifamiliar de dos plantas en estructura de acero",
+        "en": "Two storey steel framed single family house"
+      },
+      "summary": {
+        "es": "Juego completo de 20 láminas A0 de una vivienda de 239 m² con terraza accesible: arquitectura, instalaciones eléctricas e hidrosanitarias, cimentación, pórticos de acero, nudos, losa colaborante, muros y planillas de acero.",
+        "en": "Full set of 20 A0 sheets for a 239 m² house with an accessible roof terrace: architecture, electrical and plumbing, foundations, steel frames, connections, composite deck slab, walls and steel schedules."
+      },
+      "body": {
+        "es": "La casa tiene dos plantas y una terraza accesible con tapagrada, y su estructura es de acero con losa colaborante. Hice el cálculo estructural y desarrollé el juego de planos en Revit sobre el diseño arquitectónico, en zona sísmica V según la NEC.\n\nLa cimentación son zapatas aisladas y medianeras unidas por cadenas, cada una con su planta, su corte y su vista en 3D del armado, y placas de anclaje para las columnas. Los quince tipos de nudo, de la base a la cubierta, se dibujan uno por uno en 3D con sus placas, rigidizadores y pernos.\n\nEl juego cierra con la losa colaborante en despiece explotado, los muros con su armado y dos planillas sacadas de las tablas del modelo: una de acero de refuerzo y otra de acero estructural, con su resumen por diámetro y por perfil.",
+        "en": "The house has two floors and an accessible roof terrace with a stair enclosure, and its structure is steel with a composite deck slab. I did the structural calculation and developed the drawing set in Revit on top of the architectural design, in seismic zone V under the NEC.\n\nThe foundations are isolated and edge footings tied by grade beams, each with its plan, section and 3D view of the reinforcement, plus column base plates. The fifteen connection types, from base to roof, are drawn one by one in 3D with their plates, stiffeners and bolts.\n\nThe set closes with the composite slab in an exploded view, the walls with their reinforcement and two schedules taken from the model tables: one for reinforcing steel and one for structural steel, summarised by bar size and by section."
+      },
+      "technologies": [
+        "Revit",
+        "Acero estructural",
+        "Losa colaborante",
+        "NEC",
+        "Instalaciones MEP"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/vivienda-unifamiliar/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/vivienda-unifamiliar/01_vista_sureste.png",
+          "caption": {
+            "es": "Vista sureste de la vivienda",
+            "en": "South east view of the house"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/02_corte_longitudinal_3d.png",
+          "caption": {
+            "es": "Corte longitudinal en 3D",
+            "en": "Longitudinal section in 3D"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/03_corte_transversal_3d.png",
+          "caption": {
+            "es": "Corte transversal en 3D",
+            "en": "Cross section in 3D"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/04_planta_baja_3d.png",
+          "caption": {
+            "es": "Planta baja amoblada en 3D",
+            "en": "Furnished ground floor in 3D"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/05_planta_alta_3d.png",
+          "caption": {
+            "es": "Planta alta amoblada en 3D",
+            "en": "Furnished upper floor in 3D"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/06_cimentacion_3d.png",
+          "caption": {
+            "es": "Cimentación con su armado en 3D",
+            "en": "Foundations with their reinforcement in 3D"
+          },
+          "order": 6
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/07_zapatas_3d.png",
+          "caption": {
+            "es": "Zapatas, cortes y placas de anclaje",
+            "en": "Footings, sections and base plates"
+          },
+          "order": 7
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/08_nudos_acero.png",
+          "caption": {
+            "es": "Los quince nudos de acero en 3D",
+            "en": "The fifteen steel connections in 3D"
+          },
+          "order": 8
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/10_instalaciones_3d.png",
+          "caption": {
+            "es": "Agua caliente en 3D",
+            "en": "Hot water system in 3D"
+          },
+          "order": 9
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v01.png",
+          "title": {
+            "es": "ARQ-01 · Plantas arquitectónicas",
+            "en": "ARQ-01 · Floor plans"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v02.png",
+          "title": {
+            "es": "ARQ-02 · Fachadas y cortes",
+            "en": "ARQ-02 · Elevations and sections"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v03.png",
+          "title": {
+            "es": "ARQ-03 · Vistas 3D y cuadros",
+            "en": "ARQ-03 · 3D views and schedules"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v04.png",
+          "title": {
+            "es": "IE-01 · Luminarias",
+            "en": "IE-01 · Lighting"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v05.png",
+          "title": {
+            "es": "IE-02 · Tomacorrientes",
+            "en": "IE-02 · Power outlets"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v06.png",
+          "title": {
+            "es": "IE-03 · Interruptores",
+            "en": "IE-03 · Switches"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v07.png",
+          "title": {
+            "es": "IS-01 · Aguas servidas",
+            "en": "IS-01 · Wastewater"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v08.png",
+          "title": {
+            "es": "IS-02 · Agua caliente",
+            "en": "IS-02 · Hot water"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v09.png",
+          "title": {
+            "es": "IS-03 · Agua fría",
+            "en": "IS-03 · Cold water"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v10.png",
+          "title": {
+            "es": "E-01A · Planta de cimentación",
+            "en": "E-01A · Foundation plan"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v11.png",
+          "title": {
+            "es": "E-01B · Zapatas aisladas",
+            "en": "E-01B · Isolated footings"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v12.png",
+          "title": {
+            "es": "E-01C · Zapatas medianeras",
+            "en": "E-01C · Edge footings"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v13.png",
+          "title": {
+            "es": "E-02A · Plantas estructurales y pórtico",
+            "en": "E-02A · Framing plans and frame"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v14.png",
+          "title": {
+            "es": "E-02B · Secciones de vigas y columnas",
+            "en": "E-02B · Beam and column sections"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v15.png",
+          "title": {
+            "es": "E-02C · Nudos",
+            "en": "E-02C · Connections"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v16.png",
+          "title": {
+            "es": "E-03 · Losa con placa colaborante",
+            "en": "E-03 · Composite deck slab"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v17.png",
+          "title": {
+            "es": "E-04A · Muros",
+            "en": "E-04A · Walls"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v18.png",
+          "title": {
+            "es": "E-04B · Muros, secciones",
+            "en": "E-04B · Wall sections"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v19.png",
+          "title": {
+            "es": "E-05 · Planilla de acero de refuerzo",
+            "en": "E-05 · Reinforcing steel schedule"
+          }
+        },
+        {
+          "path": "projects/vivienda-unifamiliar/planos/lamina_v20.png",
+          "title": {
+            "es": "E-06 · Planilla de acero estructural",
+            "en": "E-06 · Structural steel schedule"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 20,
       "slug": "digital-twin-con-ml-para-monitoreo-sismico-de-edificios",
       "title": {
@@ -1238,8 +1495,8 @@
         "en": "Hillside multifamily building"
       },
       "summary": {
-        "es": "Modelo BIM completo en Revit de la ampliación de una vivienda en Quito a tres departamentos, dos locales comerciales y terraza, sobre un terreno en ladera. Arquitectura y estructura de hormigón armado con el acero detallado varilla por varilla, documentadas en nueve láminas que cierran con las planillas de hierros.",
-        "en": "Full BIM model in Revit of a house extension in Quito into three apartments, two retail units and a roof terrace, on a hillside plot. Architecture and reinforced concrete structure with rebar detailed bar by bar, documented in nine sheets that close with the bar schedules."
+        "es": "Modelo BIM completo en Revit de la ampliación de una vivienda a tres departamentos, dos locales comerciales y terraza, sobre un terreno en ladera. Arquitectura y estructura de hormigón armado con el acero detallado varilla por varilla, documentadas en nueve láminas que cierran con las planillas de hierros.",
+        "en": "Full BIM model in Revit of a house extension into three apartments, two retail units and a roof terrace, on a hillside plot. Architecture and reinforced concrete structure with rebar detailed bar by bar, documented in nine sheets that close with the bar schedules."
       },
       "body": {
         "es": "El punto de partida son los planos arquitectónicos y estructurales de 2014. A partir de ellos se construyó un solo modelo que lleva la arquitectura, el terreno con su pendiente y la estructura completa, de modo que plantas, fachadas, cortes, detalles y cantidades salen del mismo sitio y no pueden contradecirse.\n\nLa cimentación combina zapatas esquineras, de lindero, centrales y combinadas, unidas por vigas de cimentación de 30 por 55 cm. Sobre ella trabajan columnas de 30 por 30, 30 por 40 y 40 por 40 cm, vigas de 25 por 30 y 20 por 40 cm, losas por nivel y una escalera de concreto armado modelada a nivel LOD 400.\n\nEl acero está colocado en el modelo, no dibujado encima: parrillas de zapatas, armado de losas, columnas con su confinamiento en nudo y los nudos viga columna en 3D. Por eso las planillas de hierros de la última lámina salen del modelo, con marca, forma, longitud y peso de cada barra.\n\nEl modelo sigue la NEC-SE-HM, la NEC-SE-DS 2015, el ACI 318-19 y la INEN 2167 para el acero de refuerzo, con hormigón de 210 kg/cm² y acero de 4200 kg/cm².",
@@ -1897,8 +2154,8 @@
         "en": "10 storey structural wall building"
       },
       "summary": {
-        "es": "Diseño sismorresistente de un edificio de hormigón armado de 10 pisos y 35 m de altura en Quito, zona sísmica V sobre suelo D. Muros estructurales con elementos de borde confinados, modelados en ETABS y Revit y entregados en siete láminas. Proyecto de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
-        "en": "Seismic design of a 10 storey, 35 m tall reinforced concrete building in Quito, seismic zone V on soil type D. Structural walls with confined boundary elements, modelled in ETABS and Revit and delivered in seven sheets. Project for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+        "es": "Diseño sismorresistente de un edificio de hormigón armado de 10 pisos y 35 m de altura, zona sísmica V sobre suelo D. Muros estructurales con elementos de borde confinados, modelados en ETABS y Revit y entregados en siete láminas. Proyecto de la Maestría en Construcción de Estructuras Sismorresistentes.",
+        "en": "Seismic design of a 10 storey, 35 m tall reinforced concrete building, seismic zone V on soil type D. Structural walls with confined boundary elements, modelled in ETABS and Revit and delivered in seven sheets. Project for the Master in Seismic Resistant Structures."
       },
       "body": {
         "es": "El sistema combina cuatro muros estructurales de 400 mm de espesor, dos de 6,00 m y dos de 5,00 m de longitud, con pórticos de columnas de 50 por 50 cm y vigas de 30 por 50 cm. Los muros toman casi todo el cortante sísmico y los pórticos cargan la gravedad.\n\nEl armado de los muros cambia a mitad de altura. En los pisos 1 a 5, donde la demanda es mayor, los elementos de borde son más largos y llevan más acero; de los pisos 6 a 10 se reducen. Cada sección se detalla con su acero de borde, sus dos cortinas de alma y su confinamiento con cercos y grapas.\n\nEl diseño sigue la NEC-SE-HM, la NEC-SE-DS 2015 y el apartado 18.10 del ACI 318-19 para muros especiales, con hormigón de 28 MPa y acero de 420 MPa. Las láminas cierran con los cuadros de muros, columnas, vigas y losas y el resumen de volumen de hormigón.",
@@ -2178,8 +2435,8 @@
         "en": "Steel roof access for a commercial building"
       },
       "summary": {
-        "es": "Plataforma de acero, escalera de gato con jaula y barandas para llegar a la cubierta de un edificio comercial existente en Puerto Rico. Dos alternativas completas en Revit, una conceptual y otra optimizada, con planos de fabricación y detalles de anclaje en unidades imperiales.",
-        "en": "Steel platform, caged ladder and guardrails to reach the roof of an existing commercial building in Puerto Rico. Two complete alternatives in Revit, a concept and an optimised one, with fabrication drawings and anchor details in imperial units."
+        "es": "Plataforma de acero, escalera de gato con jaula y barandas para llegar a la cubierta de un edificio comercial existente. Dos alternativas completas en Revit, una conceptual y otra optimizada, con planos de fabricación y detalles de anclaje en unidades imperiales.",
+        "en": "Steel platform, caged ladder and guardrails to reach the roof of an existing commercial building. Two complete alternatives in Revit, a concept and an optimised one, with fabrication drawings and anchor details in imperial units."
       },
       "body": {
         "es": "El edificio ya tenía una escalera de hormigón hasta el último nivel, pero ningún acceso seguro a la cubierta. La solución apoya una plataforma de acero sobre el descanso superior, sube con una escalera de gato hasta pasar el parapeto y cierra el paso con una puerta con candado para que solo entre personal autorizado.\n\nSe desarrollaron dos alternativas. La conceptual arma la plataforma con perfiles C6 anclados al muro de bloque existente. La optimizada pasa a tubos HSS6x3 en los bordes libres y lleva un poste HSS3x3 sobre una columna existente, de modo que la carga baja por la estructura y no depende solo del anclaje al muro.\n\nLas barandas van a 42 pulgadas según OSHA 29 CFR 1910.29, la jaula de la escalera es de metal desplegado y los anclajes son Titen HD con informe ICC-ES ESR-2713, con sellante de poliuretano en cada perforación. El acero es ASTM A36 y A500 grado C.\n\nEl modelo, las láminas y los detalles los desarrollé yo en Revit; el ingeniero responsable del proyecto los revisó y firmó.",
@@ -2433,8 +2690,8 @@
         "en": "Natural gas pipe on a cut slope"
       },
       "summary": {
-        "es": "Sección de una línea de gas natural de 3 pulgadas que baja por un talud en una planta industrial de Puerto Rico, preparada para responder una consulta de obra: hasta dónde llega una excavadora desde el camino de acceso para colocar los soportes de la tubería.",
-        "en": "Section of a 3 inch natural gas line running down a slope at an industrial plant in Puerto Rico, prepared to answer a site question: how far an excavator on the access road can reach to place the pipe supports."
+        "es": "Sección de una línea de gas natural de 3 pulgadas que baja por un talud en una planta industrial, preparada para responder una consulta de obra: hasta dónde llega una excavadora desde el camino de acceso para colocar los soportes de la tubería.",
+        "en": "Section of a 3 inch natural gas line running down a slope at an industrial plant, prepared to answer a site question: how far an excavator on the access road can reach to place the pipe supports."
       },
       "body": {
         "es": "La consulta no era de cálculo sino de obra: si los soportes de la tubería sobre el talud se podían construir con la excavadora parada en el camino de acceso. La sección cruza el talud por la ruta de diseño y superpone las curvas de alcance del fabricante para los dos brazos posibles, de 1665 y 2210 mm.\n\nCon eso se ve qué soportes quedan dentro del alcance desde el camino y cuáles no, y la respuesta deja propuestos cuatro soportes sobre el talud a no más de 12 pies, con el tipo final a cargo del ingeniero responsable. La tubería es de acero al carbono cédula 40, ASTM A106 grado B, sin costura.\n\nLa altura del talud y el muro existente se tomaron como supuestos y la lámina los marca para verificar en campo.",
@@ -2585,6 +2842,234 @@
       ]
     },
     {
+      "slug": "laboratorio-autotronica",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 15,
+      "title": {
+        "es": "Adecuación de un laboratorio universitario",
+        "en": "Refit of a university laboratory"
+      },
+      "summary": {
+        "es": "Propuesta de redistribución de un laboratorio de autotrónica con anexo, modelada en Revit desde los planos as built: 17 láminas de arquitectura, estructura, cubierta metálica, eléctricas y sanitarias, con cantidades tomadas de las tablas del modelo.",
+        "en": "Layout proposal for an automotive electronics laboratory with an annex, modelled in Revit from the as built drawings: 17 sheets of architecture, structure, steel roof, electrical and plumbing, with quantities taken from the model schedules."
+      },
+      "body": {
+        "es": "El edificio existía; lo que cambiaba era el uso. La estructura, la envolvente y las baterías sanitarias se modelaron según los planos as built, y sobre ellas van los tabiques, puertas, mobiliario y equipos de la propuesta.\n\nEl juego cubre la planta amoblada, los cielos rasos, fachadas, cortes y vistas interiores, y en estructura la cimentación, las vigas y losa, la cubierta metálica, los cuadros de columnas, plintos, riostras y vigas, y el armado de la losa del anexo. Las instalaciones llevan alumbrado, tomacorrientes, fuerza y datos, su canalización en 3D, y agua fría, desagüe y ventilación.\n\nLos planos dicen lo que es supuesto: el armado de la losa del anexo no consta en los as built, y así queda anotado en la lámina. Las cantidades salen de las tablas del modelo a una hoja de cálculo.",
+        "en": "The building already existed; what changed was its use. Structure, envelope and restrooms were modelled from the as built drawings, and the partitions, doors, furniture and equipment of the proposal sit on top of them.\n\nThe set covers the furnished plan, ceilings, elevations, sections and interior views, and on the structural side the foundations, beams and slab, steel roof, column, footing, tie beam and beam schedules, and the annex slab reinforcement. Building services include lighting, outlets, power and data with their 3D raceways, plus cold water, drainage and venting.\n\nThe drawings say what is assumed: the annex slab reinforcement is not in the as built drawings, and the sheet says so. Quantities go from the model schedules to a spreadsheet."
+      },
+      "technologies": [
+        "Revit",
+        "As built",
+        "Estructura metálica",
+        "Instalaciones MEP",
+        "Cantidades"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "bim"
+        }
+      ],
+      "thumbnail": "projects/laboratorio-autotronica/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/laboratorio-autotronica/01_exterior.png",
+          "caption": {
+            "es": "Vista exterior del laboratorio y su anexo",
+            "en": "Exterior view of the laboratory and its annex"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/laboratorio-autotronica/02_seccionada.png",
+          "caption": {
+            "es": "Vista seccionada a +2,40 m",
+            "en": "Section view at +2.40 m"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/laboratorio-autotronica/03_interiores.png",
+          "caption": {
+            "es": "Vistas interiores en 3D",
+            "en": "Interior 3D views"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/laboratorio-autotronica/04_estructura_cubierta.png",
+          "caption": {
+            "es": "Estructura metálica de cubierta",
+            "en": "Steel roof structure"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/laboratorio-autotronica/05_armado_columnas.png",
+          "caption": {
+            "es": "Cuadro de columnas y armado en 3D",
+            "en": "Column schedule and reinforcement in 3D"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/laboratorio-autotronica/06_nudo_viga_columna.png",
+          "caption": {
+            "es": "Vigas y nudo viga columna en 3D",
+            "en": "Beams and beam column joint in 3D"
+          },
+          "order": 6
+        },
+        {
+          "path": "projects/laboratorio-autotronica/07_canalizacion_3d.png",
+          "caption": {
+            "es": "Canalización eléctrica y de datos en 3D",
+            "en": "Electrical and data raceways in 3D"
+          },
+          "order": 7
+        },
+        {
+          "path": "projects/laboratorio-autotronica/08_sanitarias.png",
+          "caption": {
+            "es": "Agua fría, desagüe y ventilación",
+            "en": "Cold water, drainage and venting"
+          },
+          "order": 8
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l01.png",
+          "title": {
+            "es": "A-00 · Portada, vistas 3D e índice",
+            "en": "A-00 · Cover, 3D views and index"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l02.png",
+          "title": {
+            "es": "A-01 · Planta arquitectónica amoblada",
+            "en": "A-01 · Furnished floor plan"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l03.png",
+          "title": {
+            "es": "A-02 · Planta de cielos rasos",
+            "en": "A-02 · Ceiling plan"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l04.png",
+          "title": {
+            "es": "A-03 · Fachadas",
+            "en": "A-03 · Elevations"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l05.png",
+          "title": {
+            "es": "A-04 · Cortes A-A y B-B",
+            "en": "A-04 · Sections A-A and B-B"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l06.png",
+          "title": {
+            "es": "A-05 · Vistas 3D interiores",
+            "en": "A-05 · Interior 3D views"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l07.png",
+          "title": {
+            "es": "E-01 · Planta de cimentación",
+            "en": "E-01 · Foundation plan"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l08.png",
+          "title": {
+            "es": "E-02 · Planta estructural de vigas y losa",
+            "en": "E-02 · Beam and slab framing plan"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l09.png",
+          "title": {
+            "es": "E-03 · Estructura metálica de cubierta",
+            "en": "E-03 · Steel roof structure"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l10.png",
+          "title": {
+            "es": "E-04 · Columnas y detalles",
+            "en": "E-04 · Columns and details"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l11.png",
+          "title": {
+            "es": "E-05 · Cimentaciones, plintos y riostras",
+            "en": "E-05 · Footings and tie beams"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l12.png",
+          "title": {
+            "es": "E-06 · Cuadro de vigas",
+            "en": "E-06 · Beam schedule"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l13.png",
+          "title": {
+            "es": "E-07 · Losa del anexo y planilla de hierros",
+            "en": "E-07 · Annex slab and bar schedule"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l14.png",
+          "title": {
+            "es": "IE-01 · Alumbrado",
+            "en": "IE-01 · Lighting"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l15.png",
+          "title": {
+            "es": "IE-02 · Tomacorrientes, fuerza y datos",
+            "en": "IE-02 · Outlets, power and data"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l16.png",
+          "title": {
+            "es": "IE-03 · Canalización eléctrica y de datos en 3D",
+            "en": "IE-03 · Electrical and data raceways in 3D"
+          }
+        },
+        {
+          "path": "projects/laboratorio-autotronica/planos/lamina_l17.png",
+          "title": {
+            "es": "IS-01 · Agua fría, desagüe y ventilación",
+            "en": "IS-01 · Cold water, drainage and venting"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 14,
       "slug": "prediccion-de-carga-ultima-en-acero-a36-con-machine-learning",
       "title": {
@@ -2670,6 +3155,182 @@
           "order": 0
         }
       ]
+    },
+    {
+      "slug": "edificio-docentes",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 16,
+      "title": {
+        "es": "Edificio de docentes universitario",
+        "en": "University faculty office building"
+      },
+      "summary": {
+        "es": "Juego de 13 láminas para convertir una nave existente en oficinas de docentes: cuatro salas de 62 m², sala de profesores y servicios, con mobiliario modular, cimentación del contrapiso, agua potable, iluminación, fuerza, cuadros de carga, diagrama unifilar y red de datos.",
+        "en": "A 13 sheet set to turn an existing shed into faculty offices: four 62 m² staff rooms, a staff lounge and services, with modular furniture, slab on grade, water supply, lighting, power, panel schedules, single line diagram and data network."
+      },
+      "body": {
+        "es": "La nave existente se dividió en cuatro salas de docentes iguales, una por carrera, más una sala de profesores, bodega, cuarto eléctrico, rack y baterías sanitarias. La distribución parte de la propuesta de un arquitecto, llevada a medidas as built.\n\nCada puesto de trabajo cumple la superficie mínima por docente y los anchos de circulación de la norma técnica, y el mobiliario está modelado y codificado por carrera, de modo que las cantidades salen solas de las tablas.\n\nLas instalaciones van completas: agua potable con cisterna y bomba, iluminación, tomacorrientes y fuerza, diagrama unifilar, siete cuadros de carga y la red de datos con cada punto enlazado al rack. La última lámina reúne las vistas 3D y las cantidades.",
+        "en": "The existing shed was split into four identical staff rooms, one per programme, plus a staff lounge, storage, electrical room, rack and restrooms. The layout starts from an architect's proposal, brought to as built dimensions.\n\nEach workstation meets the minimum area per lecturer and the circulation widths of the technical standard, and the furniture is modelled and coded by programme, so quantities come straight out of the schedules.\n\nThe building services are complete: water supply with cistern and pump, lighting, outlets and power, single line diagram, seven panel schedules and the data network with every point linked to the rack. The last sheet gathers the 3D views and quantities."
+      },
+      "technologies": [
+        "Revit",
+        "Instalaciones MEP",
+        "Diagrama unifilar",
+        "Red de datos",
+        "Mobiliario BIM"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "bim"
+        }
+      ],
+      "thumbnail": "projects/edificio-docentes/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/edificio-docentes/01_interior_general.png",
+          "caption": {
+            "es": "Interior general en 3D",
+            "en": "Overall interior in 3D"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/edificio-docentes/03_ambientes_3d.png",
+          "caption": {
+            "es": "Sala de profesores y servicios en 3D",
+            "en": "Staff lounge and services in 3D"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/edificio-docentes/04_fachadas.png",
+          "caption": {
+            "es": "Fachadas, cortes y vistas exteriores",
+            "en": "Elevations, sections and exterior views"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/edificio-docentes/05_cimentacion_3d.png",
+          "caption": {
+            "es": "Excavación, contrapiso y antepecho",
+            "en": "Excavation, slab on grade and parapet"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/edificio-docentes/06_instalaciones_3d.png",
+          "caption": {
+            "es": "Instalaciones en 3D y cantidades",
+            "en": "Building services in 3D and quantities"
+          },
+          "order": 5
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d01.png",
+          "title": {
+            "es": "Planta amoblada",
+            "en": "Furnished plan"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d02.png",
+          "title": {
+            "es": "Salas de docentes",
+            "en": "Staff rooms"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d03.png",
+          "title": {
+            "es": "Profesores y servicios",
+            "en": "Lounge and services"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d04.png",
+          "title": {
+            "es": "Modular y mobiliario",
+            "en": "Modular furniture"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d05.png",
+          "title": {
+            "es": "Fachadas y cortes",
+            "en": "Elevations and sections"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d06.png",
+          "title": {
+            "es": "Excavación, contrapiso y antepecho",
+            "en": "Excavation, slab on grade and parapet"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d07.png",
+          "title": {
+            "es": "Agua potable",
+            "en": "Water supply"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d08.png",
+          "title": {
+            "es": "Iluminación",
+            "en": "Lighting"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d09.png",
+          "title": {
+            "es": "Tomacorrientes y fuerza",
+            "en": "Outlets and power"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d10.png",
+          "title": {
+            "es": "Diagrama unifilar",
+            "en": "Single line diagram"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d11.png",
+          "title": {
+            "es": "Cuadros de carga",
+            "en": "Panel schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d12.png",
+          "title": {
+            "es": "Red de datos por carrera",
+            "en": "Data network by programme"
+          }
+        },
+        {
+          "path": "projects/edificio-docentes/planos/lamina_d13.png",
+          "title": {
+            "es": "3D y cantidades",
+            "en": "3D and quantities"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
     },
     {
       "legacy_id": 13,
@@ -2761,6 +3422,176 @@
       ]
     },
     {
+      "slug": "anclaje-paneles-solares",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 17,
+      "title": {
+        "es": "Anclaje de paneles solares sobre cubierta metálica",
+        "en": "Solar array anchorage on a metal deck roof"
+      },
+      "summary": {
+        "es": "Detalle paso a paso del anclaje de la base de un sistema solar sobre una cubierta de membrana TPO y deck metálico, con pedestal de grout, y el montaje de la prueba de pull out que lo valida. Once láminas con isométricos en corte.",
+        "en": "Step by step detail of a solar racking base anchor on a TPO membrane and metal deck roof, with a grout pedestal, and the pull out test setup that validates it. Eleven sheets with cutaway isometrics."
+      },
+      "body": {
+        "es": "La cubierta es una membrana TPO sobre aislamiento rígido y deck metálico acanalado, apoyado en viguetas de alma abierta. El anclaje abre un núcleo de 8 pulgadas hasta el deck sin cortarlo, lo rellena con un pedestal de grout sin encogimiento, fija la base con doce tornillos que pasan el pedestal y el deck, y cierra con una cubierta soldada a la membrana y un perno central.\n\nCada paso tiene su lámina con un corte 2D por el eje del anclaje y un isométrico en corte, para que la cuadrilla vea exactamente qué capa toca en cada momento. Una lámina aparte resuelve los valles del deck en el borde del núcleo.\n\nLa prueba de pull out carga el anclaje en escalones de 181 lb sostenidos 2 minutos, hasta 725 y 1450 lb, con un caballete que apoya solo en dos bases fuera del anclaje y relojes en la base y en el deck. Desarrollé el modelo y las láminas.",
+        "en": "The roof is a TPO membrane over rigid insulation and fluted metal deck on open web joists. The anchor opens an 8 inch core down to the deck without cutting it, fills it with a non shrink grout pedestal, fixes the base with twelve screws through the pedestal and the deck, and closes with a cover welded to the membrane and a central bolt.\n\nEach step has its own sheet with a 2D section through the anchor axis and a cutaway isometric, so the crew sees exactly which layer it is touching at each moment. A separate sheet resolves the deck flutes at the edge of the core.\n\nThe pull out test loads the anchor in 181 lb steps held for 2 minutes, up to 725 and 1,450 lb, with a reaction frame that bears only on two bases away from the anchor and dial gauges on the base and the deck. I developed the model and the sheets."
+      },
+      "technologies": [
+        "Revit",
+        "Detalles constructivos",
+        "Prueba de pull out",
+        "Cubierta TPO",
+        "Unidades imperiales"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "construction"
+        }
+      ],
+      "thumbnail": "projects/anclaje-paneles-solares/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/anclaje-paneles-solares/01_isometrico_capas.png",
+          "caption": {
+            "es": "Capas de la cubierta en escalón",
+            "en": "Stepped roof layers"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/02_anclaje_terminado.png",
+          "caption": {
+            "es": "Anclaje terminado sobre el pedestal",
+            "en": "Finished anchor on the pedestal"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/03_abrir_nucleo.png",
+          "caption": {
+            "es": "Paso 2: abrir el núcleo",
+            "en": "Step 2: open the core"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/04_vaciar_pedestal.png",
+          "caption": {
+            "es": "Paso 4: vaciar el pedestal",
+            "en": "Step 4: pour the pedestal"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/05_base_y_tornillos.png",
+          "caption": {
+            "es": "Pasos 5 a 7: base y tornillos",
+            "en": "Steps 5 to 7: base and screws"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/06_pull_out.png",
+          "caption": {
+            "es": "Paso 10: prueba de pull out",
+            "en": "Step 10: pull out test"
+          },
+          "order": 6
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a01.png",
+          "title": {
+            "es": "VG-A · Isométrico general con capas",
+            "en": "VG-A · General isometric with layers"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a02.png",
+          "title": {
+            "es": "VG-0 · Anclaje terminado",
+            "en": "VG-0 · Finished anchor"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a03.png",
+          "title": {
+            "es": "VG-1 · Abrir el núcleo",
+            "en": "VG-1 · Open the core"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a04.png",
+          "title": {
+            "es": "VG-2 · Vaciar el pedestal",
+            "en": "VG-2 · Pour the pedestal"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a05.png",
+          "title": {
+            "es": "VG-3 · Base y tornillos",
+            "en": "VG-3 · Base and screws"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a06.png",
+          "title": {
+            "es": "VG-4 · Cubierta y perno",
+            "en": "VG-4 · Cover and bolt"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a07.png",
+          "title": {
+            "es": "VG-5 · Pull out",
+            "en": "VG-5 · Pull out"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_a08.png",
+          "title": {
+            "es": "VG-6 · Valles del deck en el borde del núcleo",
+            "en": "VG-6 · Deck flutes at the core edge"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_b01.png",
+          "title": {
+            "es": "VG-7 · Huecos para la prueba de pull out",
+            "en": "VG-7 · Openings for the pull out test"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_b02.png",
+          "title": {
+            "es": "VG-8 · Montaje de la prueba de pull out",
+            "en": "VG-8 · Pull out test setup"
+          }
+        },
+        {
+          "path": "projects/anclaje-paneles-solares/planos/lamina_b03.png",
+          "title": {
+            "es": "VG-8A · Montaje de la prueba, vista 3D",
+            "en": "VG-8A · Test setup, 3D view"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 12,
       "slug": "prediccion-de-consumo-en-pollos-cobb-500",
       "title": {
@@ -2833,6 +3664,103 @@
       "documents": []
     },
     {
+      "slug": "micropilotes-verja",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 18,
+      "title": {
+        "es": "Cimentación de una verja con micropilotes",
+        "en": "Micropile foundations for a perimeter fence"
+      },
+      "summary": {
+        "es": "Cimentación de los postes de una verja junto a la playa con micropilotes autoperforantes de barra hueca, camisa permanente y cabezal, diseñada para perder la arena suelta superior. Cuatro láminas con notas, secciones, herrajes en 3D y perfil de suelo.",
+        "en": "Foundations for the posts of a beachfront fence on self drilling hollow bar micropiles, with permanent casing and pile cap, designed to lose the upper loose sand. Four sheets with notes, sections, 3D hardware and soil profile."
+      },
+      "body": {
+        "es": "Cada poste lleva un cabezal sobre un solo micropilote de barra hueca R51, perforado con inyección continua de grout por la barra y una broca de sacrificio de 8 pulgadas. Las cargas por poste son pequeñas, pero la arena de playa no da apoyo confiable: el diseño asume como evento extremo la pérdida de los 8 pies superiores y busca la arena limosa cementada que aparece debajo.\n\nLa primera lámina reúne notas generales, notas de micropilote y la tabla de cada pieza. Las siguientes dibujan la sección típica por el eje de los postes, la punta del micropilote, el cabezal, las camisas superior e inferior, el acople y una vista 3D en corte del poste típico.\n\nLa última monta los sondeos de suelo a la misma escala vertical que el micropilote, para que se vea a qué estrato llega cada uno. El cajetín me registra como dibujante; el ingeniero responsable revisó y selló el juego.",
+        "en": "Each post sits on a cap over a single R51 hollow bar micropile, drilled with continuous grout flush through the bar and an 8 inch sacrificial bit. Post loads are small, but beach sand gives no reliable support: the design treats losing the top 8 feet as an extreme event and reaches for the cemented silty sand below.\n\nThe first sheet gathers general notes, micropile notes and the schedule of every part. The next ones draw the typical section along the post line, the micropile tip, the cap, upper and lower casings, the coupler and a 3D cutaway of a typical post.\n\nThe last one lays the soil borings at the same vertical scale as the micropile, so it is clear which layer each one reaches. The title block lists me as the drafter; the engineer of record reviewed and sealed the set."
+      },
+      "technologies": [
+        "Revit",
+        "Micropilotes",
+        "FHWA",
+        "Geotecnia",
+        "Unidades imperiales"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "geotechnical"
+        }
+      ],
+      "thumbnail": "projects/micropilotes-verja/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/micropilotes-verja/01_seccion_tipica.png",
+          "caption": {
+            "es": "Sección típica por el eje de los micropilotes",
+            "en": "Typical section along the micropile line"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/micropilotes-verja/02_cabezal_y_camisa.png",
+          "caption": {
+            "es": "Cabezal, camisas, acople y vista 3D del poste",
+            "en": "Cap, casings, coupler and 3D view of the post"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/micropilotes-verja/03_perfil_suelo.png",
+          "caption": {
+            "es": "Perfil de suelo con los sondeos y el micropilote",
+            "en": "Soil profile with borings and micropile"
+          },
+          "order": 3
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/micropilotes-verja/planos/lamina_m01.png",
+          "title": {
+            "es": "SB-001 · Notas generales y datos de replanteo",
+            "en": "SB-001 · General notes and layout data"
+          }
+        },
+        {
+          "path": "projects/micropilotes-verja/planos/lamina_m02.png",
+          "title": {
+            "es": "SB-002 · Sección típica y punta del micropilote",
+            "en": "SB-002 · Typical section and micropile tip"
+          }
+        },
+        {
+          "path": "projects/micropilotes-verja/planos/lamina_m03.png",
+          "title": {
+            "es": "SB-003 · Cabezal, camisa y herrajes",
+            "en": "SB-003 · Cap, casing and hardware"
+          }
+        },
+        {
+          "path": "projects/micropilotes-verja/planos/lamina_m04.png",
+          "title": {
+            "es": "SB-004 · Perfil de suelo y sondeos",
+            "en": "SB-004 · Soil profile and borings"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 11,
       "slug": "predictor-de-curvas-esfuerzo-deformacion-para-materiales-compuestos",
       "title": {
@@ -2895,6 +3823,204 @@
         }
       ],
       "documents": []
+    },
+    {
+      "slug": "danos-losa-nervada",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 19,
+      "title": {
+        "es": "Levantamiento de daños y reparación de una losa nervada",
+        "en": "Damage survey and repair of a ribbed slab"
+      },
+      "summary": {
+        "es": "Mapa de 159 puntos de daño en el plafón de una losa nervada de techo, clasificados por tipología y tamaño en 11 láminas, más la reposición de un paño de losa de 18 por 4 pies 8 pulgadas bajo un equipo de cocina.",
+        "en": "Map of 159 damage points on the soffit of a ribbed roof slab, classified by type and size across 11 sheets, plus the replacement of an 18 by 4 foot 8 inch slab panel under a kitchen appliance."
+      },
+      "body": {
+        "es": "La losa es el techo de una lavandería que queda bajo una cocina, y se ve desde abajo. Cada punto de daño se ubicó en planta con su tipología: cinco tipos en losa, dos en vigueta, dos en viga principal y fisuras, y su tamaño S, M o L según el área a reparar.\n\nUn plano llave divide la planta en cuatro cuadrantes con líneas de empate; cada cuadrante lleva su lámina con la tabla de sus puntos. Otras dos láminas separan los puntos por tipología, una sección esquemática muestra dónde cae cada tipo en la losa nervada y la última resume las cantidades por zona.\n\nDonde el daño obligaba a cambiar un paño completo se dibujó la reposición: losa nueva de 7 pulgadas con varilla #3 cada 8 pulgadas, anclajes con epoxy en los dos bordes largos, borde picado hasta concreto sano y apuntalamiento. Desarrollé el levantamiento y las láminas.",
+        "en": "The slab is the roof of a laundry that sits under a kitchen, seen from below. Every damage point was located in plan with its type: five in the slab, two in joists, two in the main beam and cracks, and its size S, M or L by repair area.\n\nA key plan splits the floor into four quadrants with match lines; each quadrant has its sheet with the table of its points. Two more sheets sort the points by type, a schematic section shows where each type falls on the ribbed slab and the last one totals quantities by zone.\n\nWhere damage required replacing a full panel, the replacement was drawn: a new 7 inch slab with #3 bars every 8 inches, epoxy dowels along both long edges, edges chipped back to sound concrete, and shoring. I developed the survey and the sheets."
+      },
+      "technologies": [
+        "Revit",
+        "Patología estructural",
+        "Reparación de hormigón",
+        "Levantamiento",
+        "Unidades imperiales"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "construction"
+        }
+      ],
+      "thumbnail": "projects/danos-losa-nervada/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/danos-losa-nervada/01_planta_pines.png",
+          "caption": {
+            "es": "Planta general con los 159 puntos de daño",
+            "en": "General plan with the 159 damage points"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/danos-losa-nervada/02_tipologias.png",
+          "caption": {
+            "es": "Puntos por tipología de losa",
+            "en": "Points by slab damage type"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/danos-losa-nervada/03_seccion_esquematica.png",
+          "caption": {
+            "es": "Sección esquemática con la posición de cada tipología",
+            "en": "Schematic section with the position of each type"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/danos-losa-nervada/04_detalle_zona.png",
+          "caption": {
+            "es": "Detalle de la zona bajo los equipos",
+            "en": "Detail of the area under the equipment"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/danos-losa-nervada/05_reposicion_cortes.png",
+          "caption": {
+            "es": "Reposición del paño: planta y cortes",
+            "en": "Panel replacement: plan and sections"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/danos-losa-nervada/06_reposicion_3d.png",
+          "caption": {
+            "es": "Reposición del paño: diente en la losa existente y vista 3D",
+            "en": "Panel replacement: notch in the existing slab and 3D view"
+          },
+          "order": 6
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p01.png",
+          "title": {
+            "es": "P-01 · Índice, plano llave, notas y leyenda",
+            "en": "P-01 · Index, key plan, notes and legend"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p02.png",
+          "title": {
+            "es": "P-02 · Planta general con todos los puntos",
+            "en": "P-02 · General plan with all points"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p03.png",
+          "title": {
+            "es": "P-03 · Cuadrante noroeste",
+            "en": "P-03 · North west quadrant"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p04.png",
+          "title": {
+            "es": "P-04 · Cuadrante noreste",
+            "en": "P-04 · North east quadrant"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p05.png",
+          "title": {
+            "es": "P-05 · Cuadrante suroeste",
+            "en": "P-05 · South west quadrant"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p06.png",
+          "title": {
+            "es": "P-06 · Cuadrante sureste",
+            "en": "P-06 · South east quadrant"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p07.png",
+          "title": {
+            "es": "P-07 · Puntos por tipología de losa",
+            "en": "P-07 · Points by slab type"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p08.png",
+          "title": {
+            "es": "P-08 · Puntos por tipología de vigueta, viga y fisura",
+            "en": "P-08 · Points by joist, beam and crack type"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p09.png",
+          "title": {
+            "es": "P-09 · Detalle de la zona bajo los equipos",
+            "en": "P-09 · Detail under the equipment"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p10.png",
+          "title": {
+            "es": "P-10 · Sección esquemática de la losa nervada",
+            "en": "P-10 · Schematic section of the ribbed slab"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_p11.png",
+          "title": {
+            "es": "P-11 · Resumen por zona y listado",
+            "en": "P-11 · Summary by zone and full list"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_l01.png",
+          "title": {
+            "es": "L-01 · Reposición de losa, planta y cortes",
+            "en": "L-01 · Slab replacement, plan and sections"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_l02.png",
+          "title": {
+            "es": "L-02 · Reposición de losa, vista 3D",
+            "en": "L-02 · Slab replacement, 3D view"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_k01.png",
+          "title": {
+            "es": "SK-01 · Paño de reposición, planta y secciones",
+            "en": "SK-01 · Replacement panel, plan and sections"
+          }
+        },
+        {
+          "path": "projects/danos-losa-nervada/planos/lamina_k02.png",
+          "title": {
+            "es": "SK-02 · Diente, vista 3D y notas",
+            "en": "SK-02 · Notch detail, 3D view and notes"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
     },
     {
       "legacy_id": 10,
@@ -3063,6 +4189,103 @@
         }
       ],
       "documents": []
+    },
+    {
+      "slug": "cabezal-cuatro-pilotes",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 20,
+      "title": {
+        "es": "Cabezal sobre cuatro pilotes",
+        "en": "Pile cap on four piles"
+      },
+      "summary": {
+        "es": "Cimentación profunda de una columna de 0,60 por 0,50 m: cabezal de 2,00 por 2,00 por 0,60 m sobre cuatro pilotes de 0,40 m y 15 m de longitud, con armado completo, verificación de anclaje, vista 3D y planilla de acero.",
+        "en": "Deep foundation for a 0.60 by 0.50 m column: a 2.00 by 2.00 by 0.60 m cap on four 0.40 m piles, 15 m long, with full reinforcement, anchorage check, 3D view and bar schedule."
+      },
+      "body": {
+        "es": "El cabezal lleva una malla inferior de 14 barras de 22 mm cada 14 cm en X y 19 de 18 mm cada 10 cm en Y, apoyada sobre las cabezas de los pilotes, y una malla superior de 16 mm cada 37 cm. Cada pilote tiene 6 barras de 16 mm de 7,50 m con gancho a 90 grados y espiral de 10 mm, más cerrada en los 1,20 m bajo el cabezal.\n\nEl anclaje de las barras de los pilotes dentro del cabezal se verificó en la lámina: necesita 38,9 cm y dispone de 42,5 cm. El juego son tres láminas con planta, corte A-A, sección del pilote, vista 3D del armado, cantidades de hormigón y planilla de acero. Trabajo de la maestría en estructuras sismorresistentes.",
+        "en": "The cap has a bottom mat of 14 bars of 22 mm every 14 cm in X and 19 of 18 mm every 10 cm in Y, resting on the pile heads, and a top mat of 16 mm every 37 cm. Each pile has 6 bars of 16 mm, 7.50 m long with a 90 degree hook, and a 10 mm spiral, tighter over the 1.20 m below the cap.\n\nThe anchorage of the pile bars inside the cap is checked on the sheet: it needs 38.9 cm and has 42.5 cm. The set is three sheets with plan, section A-A, pile section, 3D view of the reinforcement, concrete quantities and bar schedule. Coursework for the master's in seismic resistant structures."
+      },
+      "technologies": [
+        "Revit",
+        "Cimentación profunda",
+        "Hormigón armado",
+        "Planilla de acero"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "geotechnical"
+        }
+      ],
+      "thumbnail": "projects/cabezal-cuatro-pilotes/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/cabezal-cuatro-pilotes/01_planta_cabezal.png",
+          "caption": {
+            "es": "Planta del cabezal y los pilotes",
+            "en": "Plan of the cap and piles"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/cabezal-cuatro-pilotes/02_corte_cabezal.png",
+          "caption": {
+            "es": "Corte A-A y sección del pilote",
+            "en": "Section A-A and pile section"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/cabezal-cuatro-pilotes/03_lamina_2.png",
+          "caption": {
+            "es": "Corte, vista 3D del armado y notas",
+            "en": "Section, 3D view of the reinforcement and notes"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/cabezal-cuatro-pilotes/04_lamina_3.png",
+          "caption": {
+            "es": "Cantidades de hormigón y planilla de acero",
+            "en": "Concrete quantities and bar schedule"
+          },
+          "order": 4
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/cabezal-cuatro-pilotes/planos/lamina_c01.png",
+          "title": {
+            "es": "E-01 · Planta, corte y sección del pilote",
+            "en": "E-01 · Plan, section and pile section"
+          }
+        },
+        {
+          "path": "projects/cabezal-cuatro-pilotes/planos/lamina_c02.png",
+          "title": {
+            "es": "E-02 · Corte A-A, vista 3D y notas",
+            "en": "E-02 · Section A-A, 3D view and notes"
+          }
+        },
+        {
+          "path": "projects/cabezal-cuatro-pilotes/planos/lamina_c03.png",
+          "title": {
+            "es": "E-03 · Cantidades y planilla de acero",
+            "en": "E-03 · Quantities and bar schedule"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
     },
     {
       "legacy_id": 8,
