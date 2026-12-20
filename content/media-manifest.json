@@ -1373,6 +1373,252 @@
       "storagePath": "media/projects/vivienda-multifamiliar/planos/vivienda-multifamiliar.pdf",
       "localFile": "out\\images\\projects\\vivienda-multifamiliar\\planos\\vivienda-multifamiliar.pdf",
       "bytes": 14924973
+    },
+    "projects/acceso-cubierta-metalica/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\00_miniatura.webp",
+      "bytes": 79660
+    },
+    "projects/acceso-cubierta-metalica/01_corte_3d_escalera.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/01_corte_3d_escalera.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\01_corte_3d_escalera.webp",
+      "bytes": 154606
+    },
+    "projects/acceso-cubierta-metalica/03_guarda_y_puertas_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/03_guarda_y_puertas_3d.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\03_guarda_y_puertas_3d.webp",
+      "bytes": 193804
+    },
+    "projects/acceso-cubierta-metalica/04_alzados_plataforma.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/04_alzados_plataforma.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\04_alzados_plataforma.webp",
+      "bytes": 190926
+    },
+    "projects/acceso-cubierta-metalica/05_plantas_plataforma.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/05_plantas_plataforma.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\05_plantas_plataforma.webp",
+      "bytes": 89612
+    },
+    "projects/acceso-cubierta-metalica/06_detalles_anclaje.png": {
+      "kind": "image",
+      "storagePath": "media/projects/acceso-cubierta-metalica/06_detalles_anclaje.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\06_detalles_anclaje.webp",
+      "bytes": 66994
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_b1.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b1.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b1.webp",
+      "bytes": 539260
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_b2.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b2.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b2.webp",
+      "bytes": 465520
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_b3.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b3.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b3.webp",
+      "bytes": 230762
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_b4.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_b4.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_b4.webp",
+      "bytes": 315574
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_a1.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a1.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a1.webp",
+      "bytes": 326760
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_a2.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a2.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a2.webp",
+      "bytes": 264656
+    },
+    "projects/acceso-cubierta-metalica/planos/lamina_a3.png": {
+      "kind": "document",
+      "storagePath": "media/projects/acceso-cubierta-metalica/planos/lamina_a3.webp",
+      "localFile": "out\\images\\projects\\acceso-cubierta-metalica\\planos\\lamina_a3.webp",
+      "bytes": 271900
+    },
+    "projects/casa-29-propuesta-estructural/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/casa-29-propuesta-estructural/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\casa-29-propuesta-estructural\\00_miniatura.webp",
+      "bytes": 88930
+    },
+    "projects/casa-29-propuesta-estructural/01_modelo_ifc.png": {
+      "kind": "image",
+      "storagePath": "media/projects/casa-29-propuesta-estructural/01_modelo_ifc.webp",
+      "localFile": "out\\images\\projects\\casa-29-propuesta-estructural\\01_modelo_ifc.webp",
+      "bytes": 88930
+    },
+    "projects/casa-29-propuesta-estructural/02_plantas.png": {
+      "kind": "image",
+      "storagePath": "media/projects/casa-29-propuesta-estructural/02_plantas.webp",
+      "localFile": "out\\images\\projects\\casa-29-propuesta-estructural\\02_plantas.webp",
+      "bytes": 41842
+    },
+    "projects/casa-29-propuesta-estructural/planos/memoria-casa29-p00.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/casa-29-propuesta-estructural/planos/memoria-casa29-p00.pdf",
+      "localFile": "out\\images\\projects\\casa-29-propuesta-estructural\\planos\\memoria-casa29-p00.pdf",
+      "bytes": 841013
+    },
+    "projects/ddbd-muros-8-pisos/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\00_miniatura.webp",
+      "bytes": 50712
+    },
+    "projects/ddbd-muros-8-pisos/01_muros_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/01_muros_3d.webp",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\01_muros_3d.webp",
+      "bytes": 50712
+    },
+    "projects/ddbd-muros-8-pisos/02_perfil_desplazamientos.png": {
+      "kind": "image",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/02_perfil_desplazamientos.webp",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\02_perfil_desplazamientos.webp",
+      "bytes": 57384
+    },
+    "projects/ddbd-muros-8-pisos/04_opensees.png": {
+      "kind": "image",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/04_opensees.webp",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\04_opensees.webp",
+      "bytes": 61458
+    },
+    "projects/ddbd-muros-8-pisos/05_ductilidad.png": {
+      "kind": "image",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/05_ductilidad.webp",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\05_ductilidad.webp",
+      "bytes": 44024
+    },
+    "projects/ddbd-muros-8-pisos/planos/memoria-ddbd.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/ddbd-muros-8-pisos/planos/memoria-ddbd.pdf",
+      "localFile": "out\\images\\projects\\ddbd-muros-8-pisos\\planos\\memoria-ddbd.pdf",
+      "bytes": 1778423
+    },
+    "projects/gas-natural-en-talud/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/gas-natural-en-talud/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\gas-natural-en-talud\\00_miniatura.webp",
+      "bytes": 132660
+    },
+    "projects/gas-natural-en-talud/01_seccion_a_a.png": {
+      "kind": "image",
+      "storagePath": "media/projects/gas-natural-en-talud/01_seccion_a_a.webp",
+      "localFile": "out\\images\\projects\\gas-natural-en-talud\\01_seccion_a_a.webp",
+      "bytes": 132660
+    },
+    "projects/gas-natural-en-talud/02_plano_clave.png": {
+      "kind": "image",
+      "storagePath": "media/projects/gas-natural-en-talud/02_plano_clave.webp",
+      "localFile": "out\\images\\projects\\gas-natural-en-talud\\02_plano_clave.webp",
+      "bytes": 209412
+    },
+    "projects/gas-natural-en-talud/planos/lamina_c1.png": {
+      "kind": "document",
+      "storagePath": "media/projects/gas-natural-en-talud/planos/lamina_c1.webp",
+      "localFile": "out\\images\\projects\\gas-natural-en-talud\\planos\\lamina_c1.webp",
+      "bytes": 441552
+    },
+    "projects/mantenimiento-laboratorios/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/mantenimiento-laboratorios/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\mantenimiento-laboratorios\\00_miniatura.webp",
+      "bytes": 49788
+    },
+    "projects/mantenimiento-laboratorios/01_matriz_banco_hidrostatico.png": {
+      "kind": "image",
+      "storagePath": "media/projects/mantenimiento-laboratorios/01_matriz_banco_hidrostatico.webp",
+      "localFile": "out\\images\\projects\\mantenimiento-laboratorios\\01_matriz_banco_hidrostatico.webp",
+      "bytes": 66016
+    },
+    "projects/muro-t-momento-curvatura/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/muro-t-momento-curvatura/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\00_miniatura.webp",
+      "bytes": 45326
+    },
+    "projects/muro-t-momento-curvatura/01_momento_curvatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/muro-t-momento-curvatura/01_momento_curvatura.webp",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\01_momento_curvatura.webp",
+      "bytes": 45326
+    },
+    "projects/muro-t-momento-curvatura/02_seccion_t.png": {
+      "kind": "image",
+      "storagePath": "media/projects/muro-t-momento-curvatura/02_seccion_t.webp",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\02_seccion_t.webp",
+      "bytes": 54688
+    },
+    "projects/muro-t-momento-curvatura/03_opensees.png": {
+      "kind": "image",
+      "storagePath": "media/projects/muro-t-momento-curvatura/03_opensees.webp",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\03_opensees.webp",
+      "bytes": 95924
+    },
+    "projects/muro-t-momento-curvatura/04_modelo_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/muro-t-momento-curvatura/04_modelo_3d.webp",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\04_modelo_3d.webp",
+      "bytes": 48462
+    },
+    "projects/muro-t-momento-curvatura/planos/memoria-muro-t.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/muro-t-momento-curvatura/planos/memoria-muro-t.pdf",
+      "localFile": "out\\images\\projects\\muro-t-momento-curvatura\\planos\\memoria-muro-t.pdf",
+      "bytes": 2609555
+    },
+    "projects/pushover-portico-asce41/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/pushover-portico-asce41/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\00_miniatura.webp",
+      "bytes": 130894
+    },
+    "projects/pushover-portico-asce41/01_rotulas_x.png": {
+      "kind": "image",
+      "storagePath": "media/projects/pushover-portico-asce41/01_rotulas_x.webp",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\01_rotulas_x.webp",
+      "bytes": 130894
+    },
+    "projects/pushover-portico-asce41/02_curva_capacidad.png": {
+      "kind": "image",
+      "storagePath": "media/projects/pushover-portico-asce41/02_curva_capacidad.webp",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\02_curva_capacidad.webp",
+      "bytes": 118896
+    },
+    "projects/pushover-portico-asce41/03_modelo_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/pushover-portico-asce41/03_modelo_3d.webp",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\03_modelo_3d.webp",
+      "bytes": 123124
+    },
+    "projects/pushover-portico-asce41/04_rotulas_y.png": {
+      "kind": "image",
+      "storagePath": "media/projects/pushover-portico-asce41/04_rotulas_y.webp",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\04_rotulas_y.webp",
+      "bytes": 178432
+    },
+    "projects/pushover-portico-asce41/planos/memoria-pushover.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/pushover-portico-asce41/planos/memoria-pushover.pdf",
+      "localFile": "out\\images\\projects\\pushover-portico-asce41\\planos\\memoria-pushover.pdf",
+      "bytes": 14959597
     }
   }
 }

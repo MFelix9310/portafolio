@@ -247,6 +247,313 @@
       "created_at": null
     },
     {
+      "slug": "pushover-portico-asce41",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": -97,
+      "title": {
+        "es": "Análisis pushover de un pórtico de hormigón armado según ASCE 41-23",
+        "en": "Pushover analysis of a reinforced concrete frame per ASCE 41-23"
+      },
+      "summary": {
+        "es": "Análisis estático no lineal en las dos direcciones de un pórtico espacial de hormigón armado en SeismoStruct, con modelo de fibras, curvas de capacidad, desplazamiento objetivo según ASCE 41-23 y secuencia de rótulas plásticas.",
+        "en": "Nonlinear static analysis in both directions of a reinforced concrete space frame in SeismoStruct, with a fibre model, capacity curves, ASCE 41-23 target displacement and plastic hinge sequence."
+      },
+      "body": {
+        "es": "El pórtico tiene un vano de 7 m en X y otro de 6 m en Y, con 3 m de altura, columnas de 30 por 30 cm y vigas de 30 por 40 y 25 por 40 cm. Se modeló con fibras y plasticidad distribuida, con no linealidad geométrica y de materiales, y se empujó en cada dirección con control de respuesta.\n\nDe cada curva de capacidad sale su idealización bilineal y el desplazamiento objetivo por el método de coeficientes de ASCE 41-23 para cada nivel de desempeño. La dirección Y resulta más resistente, con una fluencia de 120,81 kN frente a 107,05 kN en X, y por eso sus desplazamientos objetivo son menores.\n\nEl daño aparece donde debe: fluencia del acero y luego aplastamiento del hormigón, con rótulas en los extremos de vigas y en la base de las columnas. La verificación de demanda frente a capacidad de rotación confirma que ningún elemento la supera en los pasos evaluados. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
+        "en": "The frame has a 7 m bay in X and a 6 m bay in Y, 3 m tall, with 30 by 30 cm columns and 30 by 40 and 25 by 40 cm beams. It was modelled with fibres and distributed plasticity, with geometric and material nonlinearity, and pushed in each direction under response control.\n\nEach capacity curve gives its bilinear idealisation and the ASCE 41-23 coefficient method target displacement for every performance level. The Y direction is stronger, yielding at 120.81 kN against 107.05 kN in X, so its target displacements are smaller.\n\nDamage shows up where it should: steel yielding and then concrete crushing, with hinges at the beam ends and the column bases. The rotation demand to capacity check confirms no member exceeds it in the evaluated steps. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+      },
+      "technologies": [
+        "SeismoStruct",
+        "ASCE 41-23",
+        "Pushover",
+        "Modelo de fibras",
+        "Hormigón armado"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/pushover-portico-asce41/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/pushover-portico-asce41/01_rotulas_x.png",
+          "caption": {
+            "es": "Deformada con rótulas plásticas en dirección X",
+            "en": "Deformed shape with plastic hinges in the X direction"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/pushover-portico-asce41/02_curva_capacidad.png",
+          "caption": {
+            "es": "Curva de capacidad y desplazamiento objetivo en X",
+            "en": "Capacity curve and target displacement in X"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/pushover-portico-asce41/03_modelo_3d.png",
+          "caption": {
+            "es": "Modelo del pórtico en SeismoStruct",
+            "en": "Frame model in SeismoStruct"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/pushover-portico-asce41/04_rotulas_y.png",
+          "caption": {
+            "es": "Deformada con rótulas plásticas en dirección Y",
+            "en": "Deformed shape with plastic hinges in the Y direction"
+          },
+          "order": 4
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/pushover-portico-asce41/planos/memoria-pushover.pdf",
+          "title": {
+            "es": "Memoria de cálculo en PDF",
+            "en": "Calculation report in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
+      "slug": "ddbd-muros-8-pisos",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": -96,
+      "title": {
+        "es": "Diseño directo basado en desplazamientos de un edificio de muros de 8 pisos",
+        "en": "Direct displacement based design of an 8 storey wall building"
+      },
+      "summary": {
+        "es": "Diseño sísmico por desplazamientos de un edificio de muros de hormigón armado de 8 pisos y su verificación con un modelo no lineal en OpenSees, que reproduce los desplazamientos y las derivas de diseño.",
+        "en": "Displacement based seismic design of an 8 storey reinforced concrete wall building and its check with a nonlinear OpenSees model, which reproduces the design displacements and drifts."
+      },
+      "body": {
+        "es": "En lugar de partir de una fuerza y comprobar después cuánto se mueve el edificio, el método fija primero el desplazamiento que se acepta y de ahí obtiene la rigidez y el cortante que necesita la estructura.\n\nEl perfil de desplazamientos de diseño da una altura efectiva de 20,72 m y un desplazamiento de 0,225 m. Con un amortiguamiento equivalente del sistema, el periodo efectivo sale de 1,386 s y el cortante basal de unos 10 000 kN, repartido entre muros de 6, 4 y 3 m. El de 3 m apenas llega a fluencia, y el cálculo lo deja a la vista.\n\nLa verificación en OpenSees empuja el mismo edificio hasta el desplazamiento de techo de diseño y compara desplazamientos y derivas piso a piso con los del método. El cálculo se repitió en una hoja de Excel para comprobarlo por dos caminos. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
+        "en": "Instead of starting from a force and checking afterwards how much the building moves, the method fixes the acceptable displacement first and derives the stiffness and shear the structure needs.\n\nThe design displacement profile gives an effective height of 20.72 m and a displacement of 0.225 m. With an equivalent system damping, the effective period comes out at 1.386 s and the base shear at about 10,000 kN, shared between 6, 4 and 3 m walls. The 3 m wall barely reaches yield, and the calculation makes that visible.\n\nThe OpenSees check pushes the same building to the design roof displacement and compares storey displacements and drifts with the method. The calculation was repeated in an Excel sheet to verify it two ways. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+      },
+      "technologies": [
+        "OpenSees",
+        "Python",
+        "DDBD",
+        "Hormigón armado",
+        "Excel"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/ddbd-muros-8-pisos/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/ddbd-muros-8-pisos/01_muros_3d.png",
+          "caption": {
+            "es": "Disposición de los muros en 3D",
+            "en": "Wall layout in 3D"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/ddbd-muros-8-pisos/02_perfil_desplazamientos.png",
+          "caption": {
+            "es": "Perfil de desplazamientos de diseño con sus componentes elástica y plástica",
+            "en": "Design displacement profile with its elastic and plastic parts"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/ddbd-muros-8-pisos/04_opensees.png",
+          "caption": {
+            "es": "Desplazamientos y derivas: método frente a OpenSees",
+            "en": "Displacements and drifts: method against OpenSees"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/ddbd-muros-8-pisos/05_ductilidad.png",
+          "caption": {
+            "es": "Ductilidad y amortiguamiento de cada muro",
+            "en": "Ductility and damping of each wall"
+          },
+          "order": 4
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/ddbd-muros-8-pisos/planos/memoria-ddbd.pdf",
+          "title": {
+            "es": "Memoria de cálculo en PDF",
+            "en": "Calculation report in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
+      "slug": "muro-t-momento-curvatura",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": -95,
+      "title": {
+        "es": "Muro de sección T: momento curvatura y capacidad",
+        "en": "T section wall: moment curvature and capacity"
+      },
+      "summary": {
+        "es": "Diagramas momento curvatura y curvas de capacidad de un muro de hormigón armado en T en las dos direcciones del sismo, resueltos por tres caminos: análisis de fibras propio, OpenSees y SeismoStruct.",
+        "en": "Moment curvature diagrams and capacity curves of a reinforced concrete T wall for both earthquake directions, solved three ways: an in house fibre analysis, OpenSees and SeismoStruct."
+      },
+      "body": {
+        "es": "El muro tiene un ala de 4,00 por 0,40 m y un alma de 6,60 por 0,40 m, con 7,00 m de longitud, 113 barras de 18 mm y estribos de 12 mm cada 150 mm, con cuatro elementos de borde confinados. La forma en T hace que responda distinto según el sentido del sismo, y por eso cada dirección se calcula aparte.\n\nEl análisis de fibras con el hormigón confinado de Mander da el diagrama momento curvatura y sus niveles de desempeño. Con él se obtienen las curvas de capacidad del muro y los factores de confinamiento de los elementos de borde.\n\nOpenSees y SeismoStruct repiten el mismo muro y los tres resultados se comparan nivel por nivel, de modo que cada cifra queda contrastada por un segundo programa. Trabajo de la Maestría en Construcción de Estructuras Sismorresistentes de la Universidad Politécnica Salesiana.",
+        "en": "The wall has a 4.00 by 0.40 m flange and a 6.60 by 0.40 m web, 7.00 m long, with 113 bars of 18 mm and 12 mm hoops every 150 mm, and four confined boundary elements. The T shape makes it respond differently depending on the earthquake direction, so each direction is calculated separately.\n\nThe fibre analysis with Mander confined concrete gives the moment curvature diagram and its performance levels. From it come the wall capacity curves and the confinement factors of the boundary elements.\n\nOpenSees and SeismoStruct repeat the same wall and the three results are compared level by level, so every figure is checked against a second program. Coursework for the Master in Seismic Resistant Structures at Universidad Politécnica Salesiana."
+      },
+      "technologies": [
+        "OpenSees",
+        "SeismoStruct",
+        "Python",
+        "Momento curvatura",
+        "Hormigón armado"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/muro-t-momento-curvatura/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/muro-t-momento-curvatura/01_momento_curvatura.png",
+          "caption": {
+            "es": "Momento curvatura del muro con fibras, OpenSees y SeismoStruct",
+            "en": "Wall moment curvature with fibres, OpenSees and SeismoStruct"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/muro-t-momento-curvatura/02_seccion_t.png",
+          "caption": {
+            "es": "Sección T con su armado y los elementos de borde",
+            "en": "T section with its reinforcement and boundary elements"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/muro-t-momento-curvatura/03_opensees.png",
+          "caption": {
+            "es": "Momento curvatura y curvas de capacidad en OpenSees",
+            "en": "Moment curvature and capacity curves in OpenSees"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/muro-t-momento-curvatura/04_modelo_3d.png",
+          "caption": {
+            "es": "Modelo 3D y deformadas al final del pushover",
+            "en": "3D model and deformed shapes at the end of the pushover"
+          },
+          "order": 4
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/muro-t-momento-curvatura/planos/memoria-muro-t.pdf",
+          "title": {
+            "es": "Memoria de cálculo en PDF",
+            "en": "Calculation report in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
+      "slug": "casa-29-propuesta-estructural",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": -94,
+      "title": {
+        "es": "Propuesta estructural en IFC desde un modelo sin cotas",
+        "en": "Structural proposal in IFC from an undimensioned model"
+      },
+      "summary": {
+        "es": "Estructura preliminar de una vivienda en Riobamba levantada desde un DXF de 13 115 caras 3D sin cotas, ejes ni materiales, y entregada como modelo IFC4 validado con 63 elementos, cargas y demandas gravitacionales.",
+        "en": "Preliminary structure for a house in Riobamba built from a DXF of 13,115 3D faces with no dimensions, grids or materials, delivered as a validated IFC4 model with 63 elements, loads and gravity demands."
+      },
+      "body": {
+        "es": "El punto de partida era un modelo de arquitectura que solo traía caras 3D. Su cabecera decía milímetros, pero los escalones de 0,1667 por 0,30 y los niveles de 3 unidades apuntaban a metros, así que la escala quedó como supuesto declarado y se pidió una medida real para confirmarla.\n\nSobre esa geometría se propusieron 28 tramos de columnas, 24 vigas continuas, 7 tramos de muros y 4 losas, respetando el receso de la escalera, los distintos planos de cubierta y las ventanas del muro posterior. El IFC4 pasó la validación de esquema y generó 63 de 63 geometrías, y se entregó con visor 3D y los datos de geometría y cargas para poder reproducirlo.\n\nLa memoria dice con claridad lo que es y lo que no: cubre cargas y demandas gravitacionales locales, y deja pendientes el análisis global, el armado, las conexiones y la cimentación. Validar el archivo comprueba el archivo, no la seguridad de la estructura.",
+        "en": "The starting point was an architectural model that only had 3D faces. Its header said millimetres, but steps of 0.1667 by 0.30 and levels of 3 units pointed to metres, so the scale was kept as a stated assumption and a real measurement was requested to confirm it.\n\nOn that geometry the proposal placed 28 column segments, 24 continuous beams, 7 wall segments and 4 slabs, keeping the stair recess, the different roof planes and the rear wall windows. The IFC4 passed schema validation and generated 63 of 63 geometries, and was delivered with a 3D viewer and the geometry and load data needed to reproduce it.\n\nThe report states clearly what it is and what it is not: it covers local gravity loads and demands, and leaves the global analysis, reinforcement, connections and foundations pending. Validating the file proves the file, not the safety of the structure."
+      },
+      "technologies": [
+        "IFC4",
+        "DXF",
+        "BIM",
+        "Visor 3D"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "bim"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/casa-29-propuesta-estructural/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/casa-29-propuesta-estructural/01_modelo_ifc.png",
+          "caption": {
+            "es": "Modelo IFC4 de la estructura propuesta",
+            "en": "IFC4 model of the proposed structure"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/casa-29-propuesta-estructural/02_plantas.png",
+          "caption": {
+            "es": "Cortes geométricos del modelo de arquitectura",
+            "en": "Geometric sections of the architectural model"
+          },
+          "order": 2
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/casa-29-propuesta-estructural/planos/memoria-casa29-p00.pdf",
+          "title": {
+            "es": "Memoria preliminar P00 en PDF",
+            "en": "Preliminary report P00 in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 29,
       "slug": "structrelai-data-engineering-data-science-para-confiabilidad-estructural",
       "title": {
@@ -1862,6 +2169,140 @@
       ]
     },
     {
+      "slug": "acceso-cubierta-metalica",
+      "featured": true,
+      "display_order": 13,
+      "status": "published",
+      "title": {
+        "es": "Acceso metálico a cubierta en un edificio comercial",
+        "en": "Steel roof access for a commercial building"
+      },
+      "summary": {
+        "es": "Plataforma de acero, escalera de gato con jaula y barandas para llegar a la cubierta de un edificio comercial existente en Puerto Rico. Dos alternativas completas en Revit, una conceptual y otra optimizada, con planos de fabricación y detalles de anclaje en unidades imperiales.",
+        "en": "Steel platform, caged ladder and guardrails to reach the roof of an existing commercial building in Puerto Rico. Two complete alternatives in Revit, a concept and an optimised one, with fabrication drawings and anchor details in imperial units."
+      },
+      "body": {
+        "es": "El edificio ya tenía una escalera de hormigón hasta el último nivel, pero ningún acceso seguro a la cubierta. La solución apoya una plataforma de acero sobre el descanso superior, sube con una escalera de gato hasta pasar el parapeto y cierra el paso con una puerta con candado para que solo entre personal autorizado.\n\nSe desarrollaron dos alternativas. La conceptual arma la plataforma con perfiles C6 anclados al muro de bloque existente. La optimizada pasa a tubos HSS6x3 en los bordes libres y lleva un poste HSS3x3 sobre una columna existente, de modo que la carga baja por la estructura y no depende solo del anclaje al muro.\n\nLas barandas van a 42 pulgadas según OSHA 29 CFR 1910.29, la jaula de la escalera es de metal desplegado y los anclajes son Titen HD con informe ICC-ES ESR-2713, con sellante de poliuretano en cada perforación. El acero es ASTM A36 y A500 grado C.\n\nEl modelo, las láminas y los detalles los desarrollé yo en Revit; el ingeniero responsable del proyecto los revisó y firmó.",
+        "en": "The building already had a concrete stair to the top floor, but no safe access to the roof. The solution rests a steel platform on the upper landing, climbs with a ladder past the parapet, and closes the way with a lockable gate so only authorised staff get through.\n\nTwo alternatives were developed. The concept builds the platform from C6 channels anchored to the existing block wall. The optimised one moves to HSS6x3 tubes on the free edges and adds an HSS3x3 post on top of an existing column, so the load goes down through the structure instead of relying only on the wall anchors.\n\nGuardrails are 42 inches per OSHA 29 CFR 1910.29, the ladder cage is expanded metal, and the anchors are Titen HD with ICC-ES report ESR-2713, with polyurethane sealant in every hole. Steel is ASTM A36 and A500 grade C.\n\nI developed the model, the sheets and the details in Revit; the engineer of record reviewed and sealed them."
+      },
+      "technologies": [
+        "Revit",
+        "Acero estructural",
+        "AISC",
+        "OSHA 1910",
+        "Unidades imperiales"
+      ],
+      "project_url": null,
+      "repository_url": null,
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/acceso-cubierta-metalica/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/acceso-cubierta-metalica/01_corte_3d_escalera.png",
+          "caption": {
+            "es": "Corte 3D del núcleo de escalera con la plataforma y la escalera de gato",
+            "en": "3D cutaway of the stair core with the platform and ladder"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/03_guarda_y_puertas_3d.png",
+          "caption": {
+            "es": "Plataforma, barandas y puerta con candado en 3D",
+            "en": "Platform, guardrails and lockable gate in 3D"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/04_alzados_plataforma.png",
+          "caption": {
+            "es": "Remate de la escalera en cubierta con la jaula y la tapa abatible",
+            "en": "Ladder top at roof level with the cage and hinged lid"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/05_plantas_plataforma.png",
+          "caption": {
+            "es": "Plantas de estructura y anclaje de la plataforma y de barandas y puerta",
+            "en": "Platform framing and anchor plan, and guard and gate plan"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/06_detalles_anclaje.png",
+          "caption": {
+            "es": "Anclajes Titen HD a través del tubo HSS y del perfil C con calzas",
+            "en": "Titen HD anchors through the HSS tube and through the channel with shims"
+          },
+          "order": 5
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_b1.png",
+          "title": {
+            "es": "Alternativa optimizada · Notas generales y plantas",
+            "en": "Optimised option · General notes and plans"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_b2.png",
+          "title": {
+            "es": "Alternativa optimizada · Alzados y cortes de la plataforma",
+            "en": "Optimised option · Platform elevations and sections"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_b3.png",
+          "title": {
+            "es": "Alternativa optimizada · Cortes de escalera",
+            "en": "Optimised option · Stair sections"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_b4.png",
+          "title": {
+            "es": "Alternativa optimizada · Detalles",
+            "en": "Optimised option · Details"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_a1.png",
+          "title": {
+            "es": "Alternativa conceptual · Notas generales y plantas",
+            "en": "Concept option · General notes and plans"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_a2.png",
+          "title": {
+            "es": "Alternativa conceptual · Alzados y cortes",
+            "en": "Concept option · Elevations and sections"
+          }
+        },
+        {
+          "path": "projects/acceso-cubierta-metalica/planos/lamina_a3.png",
+          "title": {
+            "es": "Alternativa conceptual · Detalles de conexión",
+            "en": "Concept option · Connection details"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 16,
       "slug": "predictor-de-costos-de-construccion-con-machine-learning-y-gui-profesional",
       "title": {
@@ -1981,6 +2422,73 @@
           "order": 0
         }
       ]
+    },
+    {
+      "slug": "gas-natural-en-talud",
+      "featured": true,
+      "display_order": 14,
+      "status": "published",
+      "title": {
+        "es": "Tubería de gas natural en un talud de corte",
+        "en": "Natural gas pipe on a cut slope"
+      },
+      "summary": {
+        "es": "Sección de una línea de gas natural de 3 pulgadas que baja por un talud en una planta industrial de Puerto Rico, preparada para responder una consulta de obra: hasta dónde llega una excavadora desde el camino de acceso para colocar los soportes de la tubería.",
+        "en": "Section of a 3 inch natural gas line running down a slope at an industrial plant in Puerto Rico, prepared to answer a site question: how far an excavator on the access road can reach to place the pipe supports."
+      },
+      "body": {
+        "es": "La consulta no era de cálculo sino de obra: si los soportes de la tubería sobre el talud se podían construir con la excavadora parada en el camino de acceso. La sección cruza el talud por la ruta de diseño y superpone las curvas de alcance del fabricante para los dos brazos posibles, de 1665 y 2210 mm.\n\nCon eso se ve qué soportes quedan dentro del alcance desde el camino y cuáles no, y la respuesta deja propuestos cuatro soportes sobre el talud a no más de 12 pies, con el tipo final a cargo del ingeniero responsable. La tubería es de acero al carbono cédula 40, ASTM A106 grado B, sin costura.\n\nLa altura del talud y el muro existente se tomaron como supuestos y la lámina los marca para verificar en campo.",
+        "en": "The question was about construction, not calculation: whether the pipe supports on the slope could be built with the excavator standing on the access road. The section crosses the slope along the design route and overlays the manufacturer's reach envelopes for the two possible sticks, 1665 and 2210 mm.\n\nThat shows which supports are within reach from the road and which are not, and the answer proposes four supports on the slope at no more than 12 feet, with the final type left to the engineer of record. The pipe is schedule 40 carbon steel, ASTM A106 grade B, seamless.\n\nThe slope height and the existing wall were taken as assumptions, and the sheet flags them for field verification."
+      },
+      "technologies": [
+        "Revit",
+        "Tuberías industriales",
+        "Constructibilidad",
+        "ASTM A106"
+      ],
+      "project_url": null,
+      "repository_url": null,
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "construction"
+        }
+      ],
+      "thumbnail": "projects/gas-natural-en-talud/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/gas-natural-en-talud/01_seccion_a_a.png",
+          "caption": {
+            "es": "Sección por el talud con los soportes propuestos y el alcance de la excavadora",
+            "en": "Section through the slope with the proposed supports and the excavator reach"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/gas-natural-en-talud/02_plano_clave.png",
+          "caption": {
+            "es": "Plano clave con la ruta propuesta sobre las curvas de nivel",
+            "en": "Key plan with the proposed route over the contours"
+          },
+          "order": 2
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/gas-natural-en-talud/planos/lamina_c1.png",
+          "title": {
+            "es": "Sección A-A en el talud de corte",
+            "en": "Section A-A at the cut slope"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
     },
     {
       "legacy_id": 15,
@@ -2751,6 +3259,53 @@
           "order": 0
         }
       ]
+    },
+    {
+      "slug": "mantenimiento-laboratorios",
+      "featured": false,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 23,
+      "title": {
+        "es": "Mantenimiento preventivo de laboratorios de ingeniería",
+        "en": "Preventive maintenance of engineering laboratories"
+      },
+      "summary": {
+        "es": "Planes anuales de mantenimiento preventivo y correctivo para cinco laboratorios de una facultad de mecánica, con ficha por equipo, tareas codificadas por frecuencia y seguimiento mes a mes. Cumplimiento del 100 % en 2025.",
+        "en": "Yearly preventive and corrective maintenance plans for five laboratories of a mechanical engineering faculty, with a record per piece of equipment, tasks coded by frequency and month by month tracking. 100 % completion in 2025."
+      },
+      "body": {
+        "es": "Como responsable de los laboratorios armé y ejecuté los planes de mantenimiento de turbomaquinaria e hidráulica, mecánica de fluidos, metrología, instrumentación y control, y resistencia de materiales. Solo turbomaquinaria y fluidos suman 31 equipos registrados.\n\nCada equipo tiene su ficha con las tareas codificadas: limpieza, inspección, lubricación, ajustes, condiciones ambientales, pruebas de funcionamiento, calibración y reemplazo de partes. Cada tarea lleva su tipo, preventiva o correctiva, y su frecuencia mensual, trimestral, semestral o anual, y se marca mes a mes al ejecutarse, con observaciones del estado del equipo.\n\nEl informe de cumplimiento de 2025 cerró los cuatro planes al 100 %.",
+        "en": "As head of the laboratories I built and carried out the maintenance plans for turbomachinery and hydraulics, fluid mechanics, metrology, instrumentation and control, and strength of materials. Turbomachinery and fluids alone add up to 31 registered pieces of equipment.\n\nEach piece of equipment has its record with coded tasks: cleaning, inspection, lubrication, adjustments, environmental conditions, function tests, calibration and part replacement. Each task carries its type, preventive or corrective, and its frequency, monthly, quarterly, half yearly or yearly, and is ticked month by month when done, with notes on the equipment condition.\n\nThe 2025 completion report closed all four plans at 100 %."
+      },
+      "technologies": [
+        "Gestión de mantenimiento",
+        "Metrología",
+        "Calibración",
+        "Mantenimiento preventivo"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "construction"
+        }
+      ],
+      "thumbnail": "projects/mantenimiento-laboratorios/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/mantenimiento-laboratorios/01_matriz_banco_hidrostatico.png",
+          "caption": {
+            "es": "Ficha de ejecución de un equipo: tareas, frecuencia y cumplimiento mes a mes",
+            "en": "Execution record of one piece of equipment: tasks, frequency and month by month completion"
+          },
+          "order": 1
+        }
+      ],
+      "videos": [],
+      "documents": [],
+      "legacy_id": null,
+      "created_at": null
     }
   ],
   "experiences": [
