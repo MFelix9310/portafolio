@@ -6,6 +6,9 @@ import { getProject, getProjectSlugs } from '@/lib/api/catalog';
 import { t as localize } from '@/lib/i18n/locale';
 
 export const revalidate = 300;
+// Solo existen los slugs del build: en Netlify el servidor no lleva el catalogo,
+// asi que un slug desconocido debe dar 404 sin llegar a renderizarse.
+export const dynamicParams = false;
 
 /** Pre-render de los slugs conocidos en build; el resto llega por ISR. */
 export async function generateStaticParams() {
