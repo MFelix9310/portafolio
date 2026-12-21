@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 
 import ProjectView from '@/components/pages/ProjectView';
 import { getProject, getProjectSlugs } from '@/lib/api/catalog';
@@ -28,5 +29,7 @@ export async function generateMetadata({
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  // Un slug retirado del catalogo debe dar 404, no un error del servidor.
+  if (!(await getProject(slug))) notFound();
   return <ProjectView slug={slug} locale="es" />;
 }
