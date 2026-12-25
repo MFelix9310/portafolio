@@ -2015,6 +2015,360 @@
       "storagePath": "media/projects/vivienda-unifamiliar/planos/lamina_v20.webp",
       "localFile": "out\\images\\projects\\vivienda-unifamiliar\\planos\\lamina_v20.webp",
       "bytes": 373070
+    },
+    "projects/edificio-oficinas-acero/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\00_miniatura.webp",
+      "bytes": 213052
+    },
+    "projects/edificio-oficinas-acero/01_vista_exterior.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/01_vista_exterior.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\01_vista_exterior.webp",
+      "bytes": 234618
+    },
+    "projects/edificio-oficinas-acero/02_estructura_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/02_estructura_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\02_estructura_3d.webp",
+      "bytes": 326878
+    },
+    "projects/edificio-oficinas-acero/03_porticos_arriostrados.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/03_porticos_arriostrados.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\03_porticos_arriostrados.webp",
+      "bytes": 119560
+    },
+    "projects/edificio-oficinas-acero/04_conexiones_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/04_conexiones_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\04_conexiones_3d.webp",
+      "bytes": 43194
+    },
+    "projects/edificio-oficinas-acero/05_empalmes_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/05_empalmes_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\05_empalmes_3d.webp",
+      "bytes": 44126
+    },
+    "projects/edificio-oficinas-acero/06_instalaciones_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/06_instalaciones_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\06_instalaciones_3d.webp",
+      "bytes": 227468
+    },
+    "projects/edificio-oficinas-acero/07_interiores_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-oficinas-acero/07_interiores_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\07_interiores_3d.webp",
+      "bytes": 116584
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h01.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h01.webp",
+      "bytes": 636748
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h02.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h02.webp",
+      "bytes": 314256
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h03.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h03.webp",
+      "bytes": 307390
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h04.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h04.webp",
+      "bytes": 306420
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h05.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h05.webp",
+      "bytes": 305402
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h06.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h06.webp",
+      "bytes": 221350
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h07.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h07.webp",
+      "bytes": 188782
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h08.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h08.webp",
+      "bytes": 192536
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h09.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h09.webp",
+      "bytes": 635366
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h10.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h10.webp",
+      "bytes": 512204
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h11.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h11.webp",
+      "bytes": 287138
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h12.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h12.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h12.webp",
+      "bytes": 534238
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h13.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h13.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h13.webp",
+      "bytes": 311264
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h14.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h14.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h14.webp",
+      "bytes": 183210
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h15.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h15.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h15.webp",
+      "bytes": 305746
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h16.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h16.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h16.webp",
+      "bytes": 481020
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h17.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h17.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h17.webp",
+      "bytes": 896516
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h18.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h18.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h18.webp",
+      "bytes": 730714
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h19.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h19.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h19.webp",
+      "bytes": 381966
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h20.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h20.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h20.webp",
+      "bytes": 532166
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h21.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h21.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h21.webp",
+      "bytes": 243274
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h22.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h22.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h22.webp",
+      "bytes": 232966
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h23.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h23.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h23.webp",
+      "bytes": 232852
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h24.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h24.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h24.webp",
+      "bytes": 230110
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h25.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h25.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h25.webp",
+      "bytes": 211122
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h26.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h26.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h26.webp",
+      "bytes": 422642
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h27.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h27.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h27.webp",
+      "bytes": 345758
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h28.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h28.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h28.webp",
+      "bytes": 216406
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h29.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h29.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h29.webp",
+      "bytes": 587686
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h30.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h30.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h30.webp",
+      "bytes": 333426
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h31.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h31.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h31.webp",
+      "bytes": 288886
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h32.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h32.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h32.webp",
+      "bytes": 385152
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h33.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h33.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h33.webp",
+      "bytes": 256688
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h34.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h34.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h34.webp",
+      "bytes": 348296
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h35.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h35.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h35.webp",
+      "bytes": 310586
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h36.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h36.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h36.webp",
+      "bytes": 482110
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h37.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h37.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h37.webp",
+      "bytes": 325548
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h38.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h38.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h38.webp",
+      "bytes": 210252
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h39.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h39.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h39.webp",
+      "bytes": 223778
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h40.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h40.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h40.webp",
+      "bytes": 185016
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h41.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h41.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h41.webp",
+      "bytes": 359352
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h42.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h42.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h42.webp",
+      "bytes": 213592
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h43.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h43.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h43.webp",
+      "bytes": 693798
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h44.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h44.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h44.webp",
+      "bytes": 471292
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h45.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h45.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h45.webp",
+      "bytes": 242338
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h46.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h46.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h46.webp",
+      "bytes": 170098
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h47.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h47.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h47.webp",
+      "bytes": 216510
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h48.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h48.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h48.webp",
+      "bytes": 229310
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h49.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h49.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h49.webp",
+      "bytes": 196970
+    },
+    "projects/edificio-oficinas-acero/planos/lamina_h50.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/lamina_h50.webp",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\lamina_h50.webp",
+      "bytes": 205584
+    },
+    "projects/edificio-oficinas-acero/planos/edificio-oficinas-acero.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-oficinas-acero/planos/edificio-oficinas-acero.pdf",
+      "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\edificio-oficinas-acero.pdf",
+      "bytes": 9442888
     }
   }
 }

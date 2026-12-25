@@ -1486,6 +1486,465 @@
       "documents": []
     },
     {
+      "slug": "edificio-oficinas-acero",
+      "featured": true,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 9,
+      "title": {
+        "es": "Edificio de oficinas de cuatro plantas en estructura de acero",
+        "en": "Four storey steel framed office building"
+      },
+      "summary": {
+        "es": "Proyecto personal con un juego de 50 láminas de arquitectura, estructura e instalaciones coordinadas en Revit: 297 vigas, 24 columnas y 8 pórticos arriostrados, con planos y cuadros sacados del mismo modelo.",
+        "en": "Personal project with a set of 50 coordinated architecture, structure and MEP sheets in Revit: 297 beams, 24 columns and 8 braced frames, with drawings and schedules taken from the same model."
+      },
+      "body": {
+        "es": "Es un edificio de oficinas de cuatro plantas sobre una retícula de 150 por 90 pies, con planta libre, salas de reuniones y un núcleo central de escaleras, ascensores y montantes. Lo planteé como proyecto personal para desarrollar un juego completo con el código IBC 2021, ASCE 7-22, ACI 318-19 y AISC 360-16, y con la nomenclatura de documentos de ISO 19650.\n\nLa estructura son vigas W con losa compuesta sobre placa colaborante, columnas W14 empalmadas a media altura y ocho pórticos con arriostramiento en chevron de perfiles HSS. La cimentación son pilotes perforados con campana unidos por vigas de cimentación. Las conexiones tipo, desde la base de columna hasta la viga sobre viga, están dibujadas en 3D.\n\nLos cuadros salen de las tablas del modelo: el acero de vigas, columnas y diagonales suma 415.285 libras, unas 8 libras por pie cuadrado. Las instalaciones de climatización, fontanería, drenaje, electricidad y protección contra incendios están coordinadas con la estructura en cortes y en 3D.\n\nLas secciones son de predimensionado. Los datos propios del sitio, como viento, lluvia y estudio de suelos, quedan marcados como pendientes en los planos.",
+        "en": "It is a four storey office building on a 150 by 90 foot grid, with open floors, meeting rooms and a central core of stairs, elevators and shafts. I set it up as a personal project to develop a full drawing set under IBC 2021, ASCE 7-22, ACI 318-19 and AISC 360-16, using ISO 19650 document naming.\n\nThe structure is W beams with a composite slab on metal deck, W14 columns spliced at mid height and eight chevron braced frames in HSS sections. The foundations are belled drilled piers tied by grade beams. The typical connections, from column base to beam on girder, are drawn in 3D.\n\nThe schedules come from the model tables: beams, columns and braces add up to 415,285 pounds of steel, about 8 pounds per square foot. HVAC, plumbing, storm drainage, electrical and fire protection are coordinated with the structure in sections and in 3D.\n\nMember sizes are preliminary. Site specific data such as wind, rain and the soil report are marked as pending on the drawings."
+      },
+      "technologies": [
+        "Revit",
+        "Acero estructural",
+        "AISC 360",
+        "ASCE 7",
+        "ISO 19650",
+        "Instalaciones MEP"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/edificio-oficinas-acero/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/edificio-oficinas-acero/01_vista_exterior.png",
+          "caption": {
+            "es": "Vista exterior del edificio",
+            "en": "Exterior view of the building"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/02_estructura_3d.png",
+          "caption": {
+            "es": "Estructura de acero completa en 3D",
+            "en": "Full steel structure in 3D"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/03_porticos_arriostrados.png",
+          "caption": {
+            "es": "Pórticos arriostrados con diagonales HSS",
+            "en": "Braced frames with HSS diagonals"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/04_conexiones_3d.png",
+          "caption": {
+            "es": "Base de columna, nudo en chevron y unión viga columna en 3D",
+            "en": "Column base, chevron joint and beam to column connection in 3D"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/05_empalmes_3d.png",
+          "caption": {
+            "es": "Colector, empalme de columna y viga sobre viga en 3D",
+            "en": "Collector, column splice and beam to girder in 3D"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/06_instalaciones_3d.png",
+          "caption": {
+            "es": "Instalaciones del edificio coordinadas con la estructura",
+            "en": "Building services coordinated with the structure"
+          },
+          "order": 6
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/07_interiores_3d.png",
+          "caption": {
+            "es": "Interiores de oficinas en 3D",
+            "en": "Office interiors in 3D"
+          },
+          "order": 7
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h01.png",
+          "title": {
+            "es": "G-001 Portada",
+            "en": "G-001 Cover sheet"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h02.png",
+          "title": {
+            "es": "A-101 Planta nivel 1",
+            "en": "A-101 Level 1 floor plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h03.png",
+          "title": {
+            "es": "A-102 Planta nivel 2",
+            "en": "A-102 Level 2 floor plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h04.png",
+          "title": {
+            "es": "A-103 Planta nivel 3",
+            "en": "A-103 Level 3 floor plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h05.png",
+          "title": {
+            "es": "A-104 Planta nivel 4",
+            "en": "A-104 Level 4 floor plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h06.png",
+          "title": {
+            "es": "A-105 Planta de cubierta",
+            "en": "A-105 Roof plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h07.png",
+          "title": {
+            "es": "A-111 Cielo raso nivel 1",
+            "en": "A-111 Level 1 reflected ceiling plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h08.png",
+          "title": {
+            "es": "A-112 Cielo raso niveles 2 a 4",
+            "en": "A-112 Levels 2 to 4 reflected ceiling plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h09.png",
+          "title": {
+            "es": "A-201 Fachadas",
+            "en": "A-201 Building elevations"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h10.png",
+          "title": {
+            "es": "A-301 Cortes del edificio",
+            "en": "A-301 Building sections"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h11.png",
+          "title": {
+            "es": "A-401 Núcleo ampliado",
+            "en": "A-401 Enlarged core plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h12.png",
+          "title": {
+            "es": "A-402 Escaleras en planta y corte",
+            "en": "A-402 Stair plans and sections"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h13.png",
+          "title": {
+            "es": "A-501 Detalles de muro exterior",
+            "en": "A-501 Exterior wall details"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h14.png",
+          "title": {
+            "es": "A-502 Alzados interiores",
+            "en": "A-502 Interior elevations"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h15.png",
+          "title": {
+            "es": "A-601 Cuadros de puertas y ventanas",
+            "en": "A-601 Door and window schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h16.png",
+          "title": {
+            "es": "A-602 Acabados y tipos de tabique",
+            "en": "A-602 Room finishes and partition types"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h17.png",
+          "title": {
+            "es": "A-901 Vista exterior en 3D",
+            "en": "A-901 Exterior 3D view"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h18.png",
+          "title": {
+            "es": "A-902 Corte en 3D",
+            "en": "A-902 3D section view"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h19.png",
+          "title": {
+            "es": "A-903 Vistas interiores en 3D",
+            "en": "A-903 Interior 3D views"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h20.png",
+          "title": {
+            "es": "S-001 Notas generales y criterios de diseño",
+            "en": "S-001 General notes and design criteria"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h21.png",
+          "title": {
+            "es": "S-101 Planta de cimentación",
+            "en": "S-101 Foundation plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h22.png",
+          "title": {
+            "es": "S-102 Estructura nivel 2",
+            "en": "S-102 Level 2 framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h23.png",
+          "title": {
+            "es": "S-103 Estructura nivel 3",
+            "en": "S-103 Level 3 framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h24.png",
+          "title": {
+            "es": "S-104 Estructura nivel 4",
+            "en": "S-104 Level 4 framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h25.png",
+          "title": {
+            "es": "S-105 Estructura de cubierta",
+            "en": "S-105 Roof framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h26.png",
+          "title": {
+            "es": "S-201 Pórticos arriostrados",
+            "en": "S-201 Braced frame elevations"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h27.png",
+          "title": {
+            "es": "S-301 Cortes estructurales",
+            "en": "S-301 Structural sections"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h28.png",
+          "title": {
+            "es": "S-401 Estructura ampliada",
+            "en": "S-401 Enlarged framing plans"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h29.png",
+          "title": {
+            "es": "S-501 Detalles típicos",
+            "en": "S-501 Typical details"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h30.png",
+          "title": {
+            "es": "S-502 Detalles típicos de acero",
+            "en": "S-502 Typical steel details"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h31.png",
+          "title": {
+            "es": "S-503 Conexiones en 3D",
+            "en": "S-503 Connection 3D views"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h32.png",
+          "title": {
+            "es": "S-504 Detalles de cimentación",
+            "en": "S-504 Foundation details"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h33.png",
+          "title": {
+            "es": "S-505 Detalles de cubierta y fachada",
+            "en": "S-505 Roof and facade details"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h34.png",
+          "title": {
+            "es": "S-601 Cuadros de columnas y cimentación",
+            "en": "S-601 Column and foundation schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h35.png",
+          "title": {
+            "es": "S-602 Cuadros de vigas y conexiones",
+            "en": "S-602 Steel framing and connection schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h36.png",
+          "title": {
+            "es": "S-901 Estructura en 3D",
+            "en": "S-901 Structure 3D views"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h37.png",
+          "title": {
+            "es": "M-001 Notas, leyenda y cuadros MEP",
+            "en": "M-001 MEP notes, legend and schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h38.png",
+          "title": {
+            "es": "M-101 Climatización nivel 1",
+            "en": "M-101 Level 1 HVAC plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h39.png",
+          "title": {
+            "es": "M-102 Climatización niveles 2 a 4",
+            "en": "M-102 Levels 2 to 4 HVAC plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h40.png",
+          "title": {
+            "es": "M-103 Equipos en cubierta",
+            "en": "M-103 Roof mechanical plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h41.png",
+          "title": {
+            "es": "M-301 Cortes MEP",
+            "en": "M-301 MEP building sections"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h42.png",
+          "title": {
+            "es": "M-501 Cortes de coordinación MEP",
+            "en": "M-501 MEP coordination sections"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h43.png",
+          "title": {
+            "es": "M-901 Instalaciones en 3D",
+            "en": "M-901 MEP 3D view"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h44.png",
+          "title": {
+            "es": "M-902 Instalaciones nivel 2 en 3D",
+            "en": "M-902 Level 2 MEP 3D view"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h45.png",
+          "title": {
+            "es": "P-101 Fontanería de baños y montante",
+            "en": "P-101 Toilet plumbing plans and riser"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h46.png",
+          "title": {
+            "es": "P-102 Drenaje pluvial",
+            "en": "P-102 Storm drainage plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h47.png",
+          "title": {
+            "es": "E-101 Iluminación y fuerza nivel 1",
+            "en": "E-101 Level 1 lighting and power plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h48.png",
+          "title": {
+            "es": "E-102 Iluminación y fuerza niveles 2 a 4",
+            "en": "E-102 Levels 2 to 4 lighting and power plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h49.png",
+          "title": {
+            "es": "FP-101 Protección contra incendios nivel 1",
+            "en": "FP-101 Level 1 fire protection plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/lamina_h50.png",
+          "title": {
+            "es": "FP-102 Protección contra incendios niveles 2 a 4",
+            "en": "FP-102 Levels 2 to 4 fire protection plan"
+          }
+        },
+        {
+          "path": "projects/edificio-oficinas-acero/planos/edificio-oficinas-acero.pdf",
+          "title": {
+            "es": "Juego completo de planos en PDF",
+            "en": "Full drawing set in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "slug": "vivienda-multifamiliar",
       "featured": true,
       "display_order": 9,
