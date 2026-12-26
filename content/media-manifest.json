@@ -2369,6 +2369,384 @@
       "storagePath": "media/projects/edificio-oficinas-acero/planos/edificio-oficinas-acero.pdf",
       "localFile": "out\\images\\projects\\edificio-oficinas-acero\\planos\\edificio-oficinas-acero.pdf",
       "bytes": 9442888
+    },
+    "projects/edificio-residencial-res4/00_miniatura.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/00_miniatura.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\00_miniatura.webp",
+      "bytes": 88070
+    },
+    "projects/edificio-residencial-res4/01_01_southwest.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/01_01_southwest.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\01_01_southwest.webp",
+      "bytes": 84508
+    },
+    "projects/edificio-residencial-res4/02_02_northeast.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/02_02_northeast.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\02_02_northeast.webp",
+      "bytes": 77112
+    },
+    "projects/edificio-residencial-res4/03_03_entrance.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/03_03_entrance.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\03_03_entrance.webp",
+      "bytes": 147962
+    },
+    "projects/edificio-residencial-res4/04_04_basement.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/04_04_basement.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\04_04_basement.webp",
+      "bytes": 86802
+    },
+    "projects/edificio-residencial-res4/05_05_level1.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/05_05_level1.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\05_05_level1.webp",
+      "bytes": 195386
+    },
+    "projects/edificio-residencial-res4/06_06_unit202.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/06_06_unit202.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\06_06_unit202.webp",
+      "bytes": 145866
+    },
+    "projects/edificio-residencial-res4/07_07_electrical_system.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/07_07_electrical_system.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\07_07_electrical_system.webp",
+      "bytes": 171212
+    },
+    "projects/edificio-residencial-res4/08_08_electrical_room.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/08_08_electrical_room.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\08_08_electrical_room.webp",
+      "bytes": 140166
+    },
+    "projects/edificio-residencial-res4/09_09_riser.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/09_09_riser.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\09_09_riser.webp",
+      "bytes": 84338
+    },
+    "projects/edificio-residencial-res4/10_10_unit202_wiring.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/10_10_unit202_wiring.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\10_10_unit202_wiring.webp",
+      "bytes": 113506
+    },
+    "projects/edificio-residencial-res4/11_11_garage_ev.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/11_11_garage_ev.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\11_11_garage_ev.webp",
+      "bytes": 111322
+    },
+    "projects/edificio-residencial-res4/12_armado_3d.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/12_armado_3d.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\12_armado_3d.webp",
+      "bytes": 105380
+    },
+    "projects/edificio-residencial-res4/13_detalles_losa_columna.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/13_detalles_losa_columna.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\13_detalles_losa_columna.webp",
+      "bytes": 94982
+    },
+    "projects/edificio-residencial-res4/14_detalles_cimentacion.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/14_detalles_cimentacion.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\14_detalles_cimentacion.webp",
+      "bytes": 105184
+    },
+    "projects/edificio-residencial-res4/15_detalles_muro_exterior.png": {
+      "kind": "image",
+      "storagePath": "media/projects/edificio-residencial-res4/15_detalles_muro_exterior.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\15_detalles_muro_exterior.webp",
+      "bytes": 95278
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r01.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r01.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r01.webp",
+      "bytes": 262894
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r02.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r02.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r02.webp",
+      "bytes": 138096
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r03.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r03.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r03.webp",
+      "bytes": 172994
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r04.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r04.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r04.webp",
+      "bytes": 266604
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r05.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r05.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r05.webp",
+      "bytes": 265836
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r06.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r06.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r06.webp",
+      "bytes": 121332
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r07.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r07.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r07.webp",
+      "bytes": 207312
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r08.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r08.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r08.webp",
+      "bytes": 191994
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r09.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r09.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r09.webp",
+      "bytes": 152772
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r10.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r10.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r10.webp",
+      "bytes": 143134
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r11.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r11.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r11.webp",
+      "bytes": 160920
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r12.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r12.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r12.webp",
+      "bytes": 215416
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r13.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r13.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r13.webp",
+      "bytes": 207998
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r14.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r14.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r14.webp",
+      "bytes": 269950
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r15.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r15.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r15.webp",
+      "bytes": 192558
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r16.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r16.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r16.webp",
+      "bytes": 295810
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r17.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r17.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r17.webp",
+      "bytes": 185962
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r18.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r18.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r18.webp",
+      "bytes": 250564
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r19.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r19.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r19.webp",
+      "bytes": 280984
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r20.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r20.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r20.webp",
+      "bytes": 329492
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r21.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r21.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r21.webp",
+      "bytes": 291338
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r22.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r22.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r22.webp",
+      "bytes": 213500
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r23.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r23.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r23.webp",
+      "bytes": 156510
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r24.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r24.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r24.webp",
+      "bytes": 157766
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r25.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r25.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r25.webp",
+      "bytes": 133280
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r26.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r26.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r26.webp",
+      "bytes": 191410
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r27.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r27.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r27.webp",
+      "bytes": 328844
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r28.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r28.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r28.webp",
+      "bytes": 296756
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r29.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r29.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r29.webp",
+      "bytes": 379798
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r30.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r30.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r30.webp",
+      "bytes": 202786
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r31.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r31.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r31.webp",
+      "bytes": 301316
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r32.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r32.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r32.webp",
+      "bytes": 139860
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r33.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r33.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r33.webp",
+      "bytes": 157488
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r34.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r34.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r34.webp",
+      "bytes": 195718
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r35.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r35.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r35.webp",
+      "bytes": 190754
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r36.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r36.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r36.webp",
+      "bytes": 149302
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r37.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r37.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r37.webp",
+      "bytes": 193278
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r38.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r38.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r38.webp",
+      "bytes": 187268
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r39.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r39.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r39.webp",
+      "bytes": 233368
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r40.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r40.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r40.webp",
+      "bytes": 282772
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r41.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r41.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r41.webp",
+      "bytes": 157130
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r42.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r42.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r42.webp",
+      "bytes": 298838
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r43.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r43.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r43.webp",
+      "bytes": 240574
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r44.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r44.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r44.webp",
+      "bytes": 262128
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r45.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r45.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r45.webp",
+      "bytes": 217538
+    },
+    "projects/edificio-residencial-res4/planos/lamina_r46.png": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/lamina_r46.webp",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\lamina_r46.webp",
+      "bytes": 266802
+    },
+    "projects/edificio-residencial-res4/planos/edificio-residencial-res4.pdf": {
+      "kind": "document",
+      "storagePath": "media/projects/edificio-residencial-res4/planos/edificio-residencial-res4.pdf",
+      "localFile": "out\\images\\projects\\edificio-residencial-res4\\planos\\edificio-residencial-res4.pdf",
+      "bytes": 14338307
     }
   }
 }

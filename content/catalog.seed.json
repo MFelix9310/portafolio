@@ -1048,6 +1048,501 @@
       ]
     },
     {
+      "slug": "edificio-residencial-res4",
+      "featured": true,
+      "status": "published",
+      "project_url": null,
+      "repository_url": null,
+      "display_order": 7,
+      "title": {
+        "es": "Edificio residencial de cuatro plantas con sótano de estacionamientos",
+        "en": "Four storey residential building over basement parking"
+      },
+      "summary": {
+        "es": "Proyecto personal de 16 departamentos con un juego de 46 láminas de arquitectura, estructura y electricidad en Revit, con 12.851 varillas modeladas a su tamaño real y el sistema eléctrico completo en 3D.",
+        "en": "Personal project with 16 apartments and a set of 46 architecture, structure and electrical sheets in Revit, with 12,851 bars modeled at their actual size and the full electrical system in 3D."
+      },
+      "body": {
+        "es": "Son cuatro plantas de vivienda sobre un sótano de estacionamientos, con 16 departamentos de 982 a 1.471 pies cuadrados, dos escaleras, ascensor, patio de juegos y pérgola. La planta ocupa 7.177 pies cuadrados sobre una retícula de 4 vanos de 28 pies. Lo desarrollé con el IBC 2021, ASCE 7-16, ACI 318-19, NEC 2023 e ICC A117.1, y con la nomenclatura de documentos de ISO 19650.\n\nLa estructura es una losa plana de 11 pulgadas sobre columnas, con muros de núcleo de hormigón para las cargas laterales, muros de sótano, zapatas aisladas y losas de cimentación en los núcleos. El espesor de la losa está comprobado con la tabla 8.3.1.1 del ACI. El armado está modelado barra por barra con su recubrimiento y radio de doblado: 12.851 varillas, 178.649 pies de barra y 92,8 toneladas, con cuadros por diámetro y por elemento sacados del modelo.\n\nLos detalles cubren el muro exterior con alero y arranque, vanos con bandeja de alféizar, tabiques con su resistencia al fuego, losa con balcón y rotura de puente térmico, empalme y estribos de columnas, zapatas, muro de sótano y escalinata.\n\nLa parte eléctrica va desde el transformador hasta cada circuito. Hay tablero general de 1.200 A, dos centros de medidores, montante con los alimentadores de los 16 departamentos, cargadores de vehículos eléctricos, iluminación y alarma de incendios, diagrama unifilar, cuadros de tableros y el cálculo de carga del departamento más grande según el NEC 220.82.\n\nLas secciones y el armado son de predimensionado. Los datos propios del sitio, como viento, sismo, nieve y estudio de suelos, quedan marcados como pendientes en los planos.",
+        "en": "It is four floors of housing over a basement garage, with 16 apartments from 982 to 1,471 square feet, two stairs, an elevator, a playground and a pergola. The footprint is 7,177 square feet on a grid of four 28 foot bays. I developed it under IBC 2021, ASCE 7-16, ACI 318-19, NEC 2023 and ICC A117.1, using ISO 19650 document naming.\n\nThe structure is an 11 inch flat plate on columns, with concrete core walls for lateral loads, basement walls, spread footings and mats at the cores. The slab thickness is checked against ACI table 8.3.1.1. The reinforcement is modeled bar by bar with its cover and bend radius: 12,851 bars, 178,649 feet of bar and 92.8 tons, with schedules by bar size and by element taken from the model.\n\nThe details cover the exterior wall with eave and base, openings with sill pans, rated partitions, the slab with a thermally broken balcony, column splices and ties, footings, the basement wall and the entrance steps.\n\nThe electrical design runs from the transformer down to each branch circuit. It includes a 1,200 A main switchboard, two meter centers, a riser with the feeders to all 16 units, EV chargers, lighting and fire alarm, a one-line diagram, panel schedules and the load calculation for the largest unit under NEC 220.82.\n\nMember sizes and reinforcement are preliminary. Site specific data such as wind, seismic, snow and the soil report are marked as pending on the drawings."
+      },
+      "technologies": [
+        "Revit",
+        "Hormigón armado",
+        "ACI 318",
+        "NEC",
+        "ISO 19650",
+        "Instalaciones eléctricas"
+      ],
+      "taxonomy": [
+        {
+          "area": "civil-bim",
+          "subarea": "completed"
+        },
+        {
+          "area": "civil-bim",
+          "subarea": "structural"
+        }
+      ],
+      "thumbnail": "projects/edificio-residencial-res4/00_miniatura.png",
+      "images": [
+        {
+          "path": "projects/edificio-residencial-res4/01_01_southwest.png",
+          "caption": {
+            "es": "Vista aérea desde el suroeste con el patio de juegos y la pérgola",
+            "en": "Aerial view from the southwest with the playground and pergola"
+          },
+          "order": 1
+        },
+        {
+          "path": "projects/edificio-residencial-res4/02_02_northeast.png",
+          "caption": {
+            "es": "Vista desde el noreste con el estacionamiento exterior y la rampa al sótano",
+            "en": "View from the northeast with surface parking and the ramp to the basement"
+          },
+          "order": 2
+        },
+        {
+          "path": "projects/edificio-residencial-res4/03_03_entrance.png",
+          "caption": {
+            "es": "Corte en 3D del acceso con escalinata, rampa y marquesina",
+            "en": "3D cut through the entrance with steps, ramp and canopy"
+          },
+          "order": 3
+        },
+        {
+          "path": "projects/edificio-residencial-res4/04_04_basement.png",
+          "caption": {
+            "es": "Sótano de estacionamientos con 16 plazas",
+            "en": "Basement garage with 16 parking stalls"
+          },
+          "order": 4
+        },
+        {
+          "path": "projects/edificio-residencial-res4/05_05_level1.png",
+          "caption": {
+            "es": "Planta del nivel 1 amoblada en 3D",
+            "en": "Furnished level 1 floor in 3D"
+          },
+          "order": 5
+        },
+        {
+          "path": "projects/edificio-residencial-res4/06_06_unit202.png",
+          "caption": {
+            "es": "Departamento 202 de tres dormitorios",
+            "en": "Three bedroom unit 202"
+          },
+          "order": 6
+        },
+        {
+          "path": "projects/edificio-residencial-res4/07_07_electrical_system.png",
+          "caption": {
+            "es": "Sistema eléctrico completo del edificio",
+            "en": "Full electrical system of the building"
+          },
+          "order": 7
+        },
+        {
+          "path": "projects/edificio-residencial-res4/08_08_electrical_room.png",
+          "caption": {
+            "es": "Cuarto eléctrico con tablero general y centros de medidores",
+            "en": "Electrical room with main switchboard and meter centers"
+          },
+          "order": 8
+        },
+        {
+          "path": "projects/edificio-residencial-res4/09_09_riser.png",
+          "caption": {
+            "es": "Montante con los alimentadores de los 16 departamentos",
+            "en": "Riser with the feeders to the 16 units"
+          },
+          "order": 9
+        },
+        {
+          "path": "projects/edificio-residencial-res4/10_10_unit202_wiring.png",
+          "caption": {
+            "es": "Circuitos C-1 a C-11 del departamento 202",
+            "en": "Branch circuits C-1 to C-11 of unit 202"
+          },
+          "order": 10
+        },
+        {
+          "path": "projects/edificio-residencial-res4/11_11_garage_ev.png",
+          "caption": {
+            "es": "Iluminación del estacionamiento, bandeja portacables y cargadores de vehículos eléctricos",
+            "en": "Garage lighting, cable tray and EV chargers"
+          },
+          "order": 11
+        },
+        {
+          "path": "projects/edificio-residencial-res4/12_armado_3d.png",
+          "caption": {
+            "es": "Armado modelado barra por barra en zapata, muro de sótano y losa con columna",
+            "en": "Reinforcement modeled bar by bar in footing, basement wall and slab with column"
+          },
+          "order": 12
+        },
+        {
+          "path": "projects/edificio-residencial-res4/13_detalles_losa_columna.png",
+          "caption": {
+            "es": "Detalles de losa, balcón con rotura de puente térmico y columnas",
+            "en": "Slab, thermally broken balcony and column details"
+          },
+          "order": 13
+        },
+        {
+          "path": "projects/edificio-residencial-res4/14_detalles_cimentacion.png",
+          "caption": {
+            "es": "Detalles de zapata, muro de sótano y escalinata",
+            "en": "Footing, basement wall and entrance step details"
+          },
+          "order": 14
+        },
+        {
+          "path": "projects/edificio-residencial-res4/15_detalles_muro_exterior.png",
+          "caption": {
+            "es": "Detalles de muro exterior, alero y arranque",
+            "en": "Exterior wall, eave and base details"
+          },
+          "order": 15
+        }
+      ],
+      "videos": [],
+      "documents": [
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r01.png",
+          "title": {
+            "es": "G-001 Portada",
+            "en": "G-001 Cover sheet"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r02.png",
+          "title": {
+            "es": "A-100 Implantación",
+            "en": "A-100 Site plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r03.png",
+          "title": {
+            "es": "A-101 Planta de estacionamientos en sótano",
+            "en": "A-101 Basement parking plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r04.png",
+          "title": {
+            "es": "A-102 Planta nivel 1",
+            "en": "A-102 Level 1 plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r05.png",
+          "title": {
+            "es": "A-103 Planta niveles 2 a 4",
+            "en": "A-103 Levels 2 to 4 plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r06.png",
+          "title": {
+            "es": "A-104 Planta de cubierta",
+            "en": "A-104 Roof plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r07.png",
+          "title": {
+            "es": "A-201 Fachada sur",
+            "en": "A-201 South elevation"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r08.png",
+          "title": {
+            "es": "A-202 Fachada norte",
+            "en": "A-202 North elevation"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r09.png",
+          "title": {
+            "es": "A-203 Fachada este",
+            "en": "A-203 East elevation"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r10.png",
+          "title": {
+            "es": "A-204 Fachada oeste",
+            "en": "A-204 West elevation"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r11.png",
+          "title": {
+            "es": "A-301 Corte longitudinal",
+            "en": "A-301 Longitudinal section"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r12.png",
+          "title": {
+            "es": "A-302 Corte por departamentos",
+            "en": "A-302 Section at units"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r13.png",
+          "title": {
+            "es": "A-303 Corte por escalera y ascensor",
+            "en": "A-303 Section at stair and elevator"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r14.png",
+          "title": {
+            "es": "A-401 Escalinata y rampa de acceso",
+            "en": "A-401 Entrance steps and ramp"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r15.png",
+          "title": {
+            "es": "A-402 Departamento tipo",
+            "en": "A-402 Typical unit"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r16.png",
+          "title": {
+            "es": "A-501 Detalles de muro exterior",
+            "en": "A-501 Exterior wall details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r17.png",
+          "title": {
+            "es": "A-502 Detalles de vanos",
+            "en": "A-502 Opening details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r18.png",
+          "title": {
+            "es": "A-503 Detalles de tabiques",
+            "en": "A-503 Partition details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r19.png",
+          "title": {
+            "es": "A-601 Cuadros",
+            "en": "A-601 Schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r20.png",
+          "title": {
+            "es": "A-901 Vistas 3D",
+            "en": "A-901 3D views"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r21.png",
+          "title": {
+            "es": "S-001 Notas generales",
+            "en": "S-001 General notes"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r22.png",
+          "title": {
+            "es": "S-101 Cimentación y sótano",
+            "en": "S-101 Foundation and basement plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r23.png",
+          "title": {
+            "es": "S-102 Estructura nivel 1",
+            "en": "S-102 Level 1 framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r24.png",
+          "title": {
+            "es": "S-103 Estructura niveles 2 a 4",
+            "en": "S-103 Levels 2 to 4 framing plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r25.png",
+          "title": {
+            "es": "S-104 Losa de cubierta",
+            "en": "S-104 Roof slab plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r26.png",
+          "title": {
+            "es": "S-301 Cortes estructurales",
+            "en": "S-301 Building sections"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r27.png",
+          "title": {
+            "es": "S-501 Detalles de cimentación",
+            "en": "S-501 Foundation details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r28.png",
+          "title": {
+            "es": "S-502 Detalles de losa y columna",
+            "en": "S-502 Slab and column details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r29.png",
+          "title": {
+            "es": "S-503 Armado en 3D y cantidades de acero",
+            "en": "S-503 Reinforcement views and quantities"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r30.png",
+          "title": {
+            "es": "S-901 Modelo estructural en 3D",
+            "en": "S-901 Structural model views"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r31.png",
+          "title": {
+            "es": "E-001 Simbología, notas y cálculo de carga",
+            "en": "E-001 Symbols, notes and load calculation"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r32.png",
+          "title": {
+            "es": "E-100 Implantación eléctrica",
+            "en": "E-100 Electrical site plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r33.png",
+          "title": {
+            "es": "E-101 Fuerza en sótano",
+            "en": "E-101 Basement power plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r34.png",
+          "title": {
+            "es": "E-102 Fuerza nivel 1",
+            "en": "E-102 Level 1 power plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r35.png",
+          "title": {
+            "es": "E-103 Fuerza niveles 2 a 4",
+            "en": "E-103 Levels 2 to 4 power plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r36.png",
+          "title": {
+            "es": "E-111 Iluminación y alarma de incendios en sótano",
+            "en": "E-111 Basement lighting and fire alarm plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r37.png",
+          "title": {
+            "es": "E-112 Iluminación y alarma de incendios nivel 1",
+            "en": "E-112 Level 1 lighting and fire alarm plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r38.png",
+          "title": {
+            "es": "E-113 Iluminación y alarma de incendios niveles 2 a 4",
+            "en": "E-113 Levels 2 to 4 lighting and fire alarm plan"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r39.png",
+          "title": {
+            "es": "E-401 Cuarto eléctrico",
+            "en": "E-401 Electrical room"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r40.png",
+          "title": {
+            "es": "E-501 Detalles eléctricos",
+            "en": "E-501 Electrical details"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r41.png",
+          "title": {
+            "es": "E-601 Diagrama unifilar",
+            "en": "E-601 One-line diagram"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r42.png",
+          "title": {
+            "es": "E-602 Cuadros de tableros",
+            "en": "E-602 Panel schedules"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r43.png",
+          "title": {
+            "es": "E-901 Cuarto eléctrico en 3D",
+            "en": "E-901 Electrical room in 3D"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r44.png",
+          "title": {
+            "es": "E-902 Montante y alimentadores en 3D",
+            "en": "E-902 Riser and feeders in 3D"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r45.png",
+          "title": {
+            "es": "E-903 Circuitos del departamento en 3D",
+            "en": "E-903 Unit wiring in 3D"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/lamina_r46.png",
+          "title": {
+            "es": "E-904 Estacionamiento y carga de vehículos eléctricos en 3D",
+            "en": "E-904 Garage and EV charging in 3D"
+          }
+        },
+        {
+          "path": "projects/edificio-residencial-res4/planos/edificio-residencial-res4.pdf",
+          "title": {
+            "es": "Juego completo de planos en PDF",
+            "en": "Full drawing set in PDF"
+          }
+        }
+      ],
+      "legacy_id": null,
+      "created_at": null
+    },
+    {
       "legacy_id": 22,
       "slug": "prediccion-de-pandeo-en-acero-conformado-en-frio-con-machine-learning",
       "title": {
